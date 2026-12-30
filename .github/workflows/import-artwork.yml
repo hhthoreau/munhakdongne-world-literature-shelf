@@ -1,0 +1,75 @@
+name: Import verified Munhakdongne artwork
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.artwork-import/bundle.json'
+permissions:
+  contents: write
+concurrency:
+  group: munhakdongne-artwork-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'hhthoreau/munhakdongne-world-literature-shelf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Validate and extract the user-supplied artwork
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, io, json, re, zipfile
+          from pathlib import Path
+          staging = Path('.artwork-import')
+          meta = json.loads((staging/'bundle.json').read_text())
+          assert len(meta['parts']) == 15
+          chunks = []
+          for i, part in enumerate(meta['parts'], 1):
+              assert part['path'] == f'part-{i:02}.bin'
+              data = (staging/part['path']).read_bytes()
+              assert len(data) == part['size']
+              assert hashlib.sha256(data).hexdigest() == part['sha256']
+              chunks.append(data)
+          archive = b''.join(chunks)
+          assert len(archive) == 22349541
+          assert hashlib.sha256(archive).hexdigest() == '2320340d59808906722f6c8398c98c690bcb5c7ceefd90ebb8a3fef7deac7c25'
+          root_files = {'README.md','_config.yml','artwork-catalog.json','books.csv','index.html','update_catalog.py','artwork/manifest.json'}
+          with zipfile.ZipFile(io.BytesIO(archive)) as z:
+              names = z.namelist()
+              assert len(names) == 549 and len(set(names)) == len(names)
+              assert z.testzip() is None and root_files <= set(names)
+              assert all(n in root_files or re.fullmatch(r'artwork/(covers|spines)/[0-9]{3}[.]jpg', n) for n in names)
+              manifest = json.loads(z.read('artwork/manifest.json'))
+              assert set(map(int, manifest)) == set(range(1, 282))
+              image_paths = set()
+              for number, faces in manifest.items():
+                  assert 'front' in faces
+                  for face, info in faces.items():
+                      assert face in ('front','spine')
+                      folder = 'covers' if face == 'front' else 'spines'
+                      path = f'artwork/{folder}/{int(number):03}.jpg'
+                      assert path == info['path']
+                      assert hashlib.sha256(z.read(path)).hexdigest() == info['sha256']
+                      image_paths.add(path)
+              assert set(names) == image_paths | root_files
+              assert len(image_paths) == 542
+              assert sum('spine' in faces for faces in manifest.values()) == 261
+              for n in names:
+                  path = Path(n)
+                  path.parent.mkdir(parents=True, exist_ok=True)
+                  path.write_bytes(z.read(n))
+          print('Verified 281 covers and 261 spines; installed 549 website files.')
+          PY
+      - name: Commit the verified site
+        shell: bash
+        run: |
+          git add README.md _config.yml artwork-catalog.json books.csv index.html update_catalog.py artwork
+          git rm -r .artwork-import
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Apply 542 verified Munhakdongne book images and static loading'
+          git push origin HEAD:main
