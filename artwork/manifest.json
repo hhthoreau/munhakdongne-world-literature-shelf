@@ -1,0 +1,5984 @@
+{
+  "1": {
+    "front": {
+      "path": "artwork/covers/001.jpg",
+      "width": 500,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "001",
+      "source_item_id": "8954609023",
+      "edition": "기본",
+      "sha256": "7e5d091f1443ef3e173e7e3af6aa4be76a01a2af2efe5bd5eb9934b115262496"
+    },
+    "spine": {
+      "path": "artwork/spines/001.jpg",
+      "width": 67,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "001",
+      "source_item_id": "8954609023",
+      "edition": "기본",
+      "sha256": "014bdfd84a33a435dfe5a9e7d79427f0c091df62b72b4c7f0ba45244ba89049d"
+    }
+  },
+  "2": {
+    "front": {
+      "path": "artwork/covers/002.jpg",
+      "width": 500,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "002",
+      "source_item_id": "8954609031",
+      "edition": "기본",
+      "sha256": "828175d7088b6e98c968bfabc49e975b59f68948b4398ddc312e3ff67a046e07"
+    },
+    "spine": {
+      "path": "artwork/spines/002.jpg",
+      "width": 93,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "002",
+      "source_item_id": "8954609031",
+      "edition": "기본",
+      "sha256": "fafdede42bcf75530a5b23c2ee0988d1fa8761da0150ca431ec93f38b799eb6f"
+    }
+  },
+  "3": {
+    "front": {
+      "path": "artwork/covers/003.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "003",
+      "source_item_id": "895460904X",
+      "edition": "기본",
+      "sha256": "687825bd41df57d6bd7f57543ac6310f03c5b62ed5756e565c0c6d55517dc743"
+    },
+    "spine": {
+      "path": "artwork/spines/003.jpg",
+      "width": 77,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "003",
+      "source_item_id": "895460904X",
+      "edition": "기본",
+      "sha256": "779cfccc1f1b028f2189ede50d585a432f8844bfd8d17c7729ab3ccdc5df8b1b"
+    }
+  },
+  "4": {
+    "front": {
+      "path": "artwork/covers/004.jpg",
+      "width": 500,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "004",
+      "source_item_id": "8954609058",
+      "edition": "기본",
+      "sha256": "8b7626dbcd995535f4af465a847e95e4621d4a2564c927ef29f3a863a5e0f463"
+    },
+    "spine": {
+      "path": "artwork/spines/004.jpg",
+      "width": 55,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "004",
+      "source_item_id": "8954609058",
+      "edition": "기본",
+      "sha256": "cb6a664860d97486b7b5b818de48c8b17880fe99a8d6043de7a438f755c2d1ae"
+    }
+  },
+  "5": {
+    "front": {
+      "path": "artwork/covers/005.jpg",
+      "width": 500,
+      "height": 707,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "005",
+      "source_item_id": "8954609066",
+      "edition": "기본",
+      "sha256": "167f903831d1d1e779b1dea46c35517f686c1fbdb4757bbc39ff629f74f8082b"
+    },
+    "spine": {
+      "path": "artwork/spines/005.jpg",
+      "width": 36,
+      "height": 707,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "005",
+      "source_item_id": "8954609066",
+      "edition": "기본",
+      "sha256": "2c52486128a96305287a1b7445d097c5fa478b0d33072eda186da38355cbb462"
+    }
+  },
+  "6": {
+    "front": {
+      "path": "artwork/covers/006.jpg",
+      "width": 500,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "006",
+      "source_item_id": "8954609074",
+      "edition": "기본",
+      "sha256": "116ba9e6de3317b38f405dd486ab28aa1b10d8fef6ca4bb4f94adf6b23473c86"
+    },
+    "spine": {
+      "path": "artwork/spines/006.jpg",
+      "width": 33,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "006",
+      "source_item_id": "8954609074",
+      "edition": "기본",
+      "sha256": "572f66e2c1366b39acf4dfd247bdfaa6d979eef58901a1482e76efcdb81a08ce"
+    }
+  },
+  "7": {
+    "front": {
+      "path": "artwork/covers/007.jpg",
+      "width": 900,
+      "height": 1351,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "007",
+      "source_item_id": "8954609171",
+      "edition": "기본",
+      "sha256": "2a170533206fa3b0584402fc2eaaa3c26756f917220b1882c814b7e15cb54d63"
+    },
+    "spine": {
+      "path": "artwork/spines/007.jpg",
+      "width": 56,
+      "height": 730,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "007-sp",
+      "source_item_id": "8954610463",
+      "edition": "리커버 특별판",
+      "sha256": "4893b85c7032d01c6ee542697f61467a1a7ae0691210b89e4d8613dc0b630f76"
+    }
+  },
+  "8": {
+    "front": {
+      "path": "artwork/covers/008.jpg",
+      "width": 500,
+      "height": 722,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "008",
+      "source_item_id": "8954609090",
+      "edition": "기본",
+      "sha256": "6f48cef60a978a8bdac8a246f115ad46abe952568c2d10be427ec775356ae97e"
+    }
+  },
+  "9": {
+    "front": {
+      "path": "artwork/covers/009.jpg",
+      "width": 500,
+      "height": 721,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "009",
+      "source_item_id": "8954609104",
+      "edition": "기본",
+      "sha256": "9046f80c034dc59b5698e5e10951088502b9273ba0478c6b8430021aef84c0f4"
+    },
+    "spine": {
+      "path": "artwork/spines/009.jpg",
+      "width": 35,
+      "height": 721,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "009",
+      "source_item_id": "8954609104",
+      "edition": "기본",
+      "sha256": "9658a51a39ca617f57f176ffacb594d7902f58df5fd2fb69740d0325996363a3"
+    }
+  },
+  "10": {
+    "front": {
+      "path": "artwork/covers/010.jpg",
+      "width": 500,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "010",
+      "source_item_id": "8954609112",
+      "edition": "기본",
+      "sha256": "760c28ec1f3edd48b931bca432a8d0ef11134a0a503d21eeb69a7e0d55bc8609"
+    },
+    "spine": {
+      "path": "artwork/spines/010.jpg",
+      "width": 77,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "010",
+      "source_item_id": "8954609112",
+      "edition": "기본",
+      "sha256": "eacc109ad267ef34c20302959d2dfaf8b80c44ff2f83bd30fbc95f4e2cdd3a30"
+    }
+  },
+  "11": {
+    "front": {
+      "path": "artwork/covers/011.jpg",
+      "width": 500,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "011",
+      "source_item_id": "8954609120",
+      "edition": "기본",
+      "sha256": "1f8778be2ffc69bd86663321e62a18259e83c4d35aa4a10d1a9e2d426648cc1f"
+    },
+    "spine": {
+      "path": "artwork/spines/011.jpg",
+      "width": 36,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "011",
+      "source_item_id": "8954609120",
+      "edition": "기본",
+      "sha256": "1a3430256fe9f17ca4b94ac9363f54d93c81d227ff860aea2eb25a6241d3148c"
+    }
+  },
+  "12": {
+    "front": {
+      "path": "artwork/covers/012.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "012",
+      "source_item_id": "8954609139",
+      "edition": "기본",
+      "sha256": "7389c293f0541f604eedcf95b557627054969959729eab99ce13c7426db6b081"
+    }
+  },
+  "13": {
+    "front": {
+      "path": "artwork/covers/013.jpg",
+      "width": 500,
+      "height": 722,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "013",
+      "source_item_id": "8954609147",
+      "edition": "기본",
+      "sha256": "1d9367fe4569a4c4e252585a5180527f1b7952da047f66d7f4acf2401b7293da"
+    }
+  },
+  "14": {
+    "front": {
+      "path": "artwork/covers/014.jpg",
+      "width": 500,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "014",
+      "source_item_id": "8954609155",
+      "edition": "기본",
+      "sha256": "15df50a493d0e29eebd861debc588dc8d53f81a6bb1a10fd6dcbca39cf0bc3d3"
+    },
+    "spine": {
+      "path": "artwork/spines/014.jpg",
+      "width": 54,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "014",
+      "source_item_id": "8954609155",
+      "edition": "기본",
+      "sha256": "b2b04733ac8c1b1626d20c1e2f831cba36ea9f5f472a3130de4a24de57b44030"
+    }
+  },
+  "15": {
+    "front": {
+      "path": "artwork/covers/015.jpg",
+      "width": 500,
+      "height": 760,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "015",
+      "source_item_id": "K842037926",
+      "edition": "기본",
+      "sha256": "74ef713c419d977e5bd4809513f65502f48fad65cbacfa111869cd2ac390a5eb"
+    },
+    "spine": {
+      "path": "artwork/spines/015.jpg",
+      "width": 66,
+      "height": 760,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "015",
+      "source_item_id": "K842037926",
+      "edition": "기본",
+      "sha256": "8a2a10b7df310ae13e3ad76b6f23e16b45bd4f4f4c0983de3ee3d14b58da1d07"
+    }
+  },
+  "16": {
+    "front": {
+      "path": "artwork/covers/016.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "016",
+      "source_item_id": "8954609082",
+      "edition": "기본",
+      "sha256": "81ac9997d55b4692b89d5e0025967910ed07734933ed2b58b6a5635d92f43f61"
+    },
+    "spine": {
+      "path": "artwork/spines/016.jpg",
+      "width": 36,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "016",
+      "source_item_id": "8954609082",
+      "edition": "기본",
+      "sha256": "c03b48ceb483f246f3e14669987d254aaef59faa12716a1d0a692f8444788596"
+    }
+  },
+  "17": {
+    "front": {
+      "path": "artwork/covers/017.jpg",
+      "width": 500,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "017",
+      "source_item_id": "895460918X",
+      "edition": "기본",
+      "sha256": "15bb4871a58bbd5858f8b32bcc407c5beddceb885f83cdd4c7567683294ca1dd"
+    },
+    "spine": {
+      "path": "artwork/spines/017.jpg",
+      "width": 47,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "017",
+      "source_item_id": "895460918X",
+      "edition": "기본",
+      "sha256": "1293d657d62e893dcf6efd1813dec561bbd70070a5a24898ed8898765f574dfd"
+    }
+  },
+  "18": {
+    "front": {
+      "path": "artwork/covers/018.jpg",
+      "width": 500,
+      "height": 709,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "018",
+      "source_item_id": "8954609198",
+      "edition": "기본",
+      "sha256": "3e4ae068437c89bf6b9d22a71ca720de951eb4651c236c2758d67316958ba3da"
+    },
+    "spine": {
+      "path": "artwork/spines/018.jpg",
+      "width": 65,
+      "height": 709,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "018",
+      "source_item_id": "8954609198",
+      "edition": "기본",
+      "sha256": "e0123dfea750fd5fc16abcfd76228ad35879f80ccfb53be7c28b782f7e8f00b0"
+    }
+  },
+  "19": {
+    "front": {
+      "path": "artwork/covers/019.jpg",
+      "width": 500,
+      "height": 759,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "019",
+      "source_item_id": "8954609201",
+      "edition": "기본",
+      "sha256": "52f10b528543aa3e106f2ac1edbefb51d90a86006121cbf9be08f184d1c6d8f8"
+    },
+    "spine": {
+      "path": "artwork/spines/019.jpg",
+      "width": 46,
+      "height": 759,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "019",
+      "source_item_id": "8954609201",
+      "edition": "기본",
+      "sha256": "84ae4a27108f0c7cc002cce53c48a8b1b46ad4e3bbe544ff6730272e65fe432a"
+    }
+  },
+  "20": {
+    "front": {
+      "path": "artwork/covers/020.jpg",
+      "width": 500,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "020",
+      "source_item_id": "895460921X",
+      "edition": "기본",
+      "sha256": "44f0ebe2fa8d22ccf726db380e28c88fc61e861dc9c0185c7c116a47ccbb5739"
+    },
+    "spine": {
+      "path": "artwork/spines/020.jpg",
+      "width": 43,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "020",
+      "source_item_id": "895460921X",
+      "edition": "기본",
+      "sha256": "7a5f68340ba6c3bb4ae506825d2b8a812b16d1b68f6db5a8d6d978e493813562"
+    }
+  },
+  "21": {
+    "front": {
+      "path": "artwork/covers/021.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "021",
+      "source_item_id": "8954610218",
+      "edition": "양장",
+      "sha256": "3d32bfc1af6029550d2fd226fcc9bfa126f81b412debc85438716e66a3987409"
+    }
+  },
+  "22": {
+    "front": {
+      "path": "artwork/covers/022.jpg",
+      "width": 500,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "022",
+      "source_item_id": "8954610005",
+      "edition": "기본",
+      "sha256": "72af9340a468f50084b1b99f3d81a7abe68e5ad1b9f121bd0f8e6d0bbba3b9bf"
+    },
+    "spine": {
+      "path": "artwork/spines/022.jpg",
+      "width": 45,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "022",
+      "source_item_id": "8954610005",
+      "edition": "기본",
+      "sha256": "8764b2246d698057329be900e431060aa1cfb7c12ddf00432c9b41dbaa074ef6"
+    }
+  },
+  "23": {
+    "front": {
+      "path": "artwork/covers/023.jpg",
+      "width": 500,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "023",
+      "source_item_id": "8954610013",
+      "edition": "기본",
+      "sha256": "a8c533dc4b339b9a1013ff34d8a09d686dea9d011b029694f52890effe454799"
+    },
+    "spine": {
+      "path": "artwork/spines/023.jpg",
+      "width": 57,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "023",
+      "source_item_id": "8954610013",
+      "edition": "기본",
+      "sha256": "6c3fbe8e6cf5870d67f45aa758c0b273e1dd533794d732982b24b41b2e2b74f7"
+    }
+  },
+  "24": {
+    "front": {
+      "path": "artwork/covers/024.jpg",
+      "width": 500,
+      "height": 723,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "024",
+      "source_item_id": "8954610021",
+      "edition": "기본",
+      "sha256": "3853511a12a5f68017aa5c606ea6f5403549bcb58836cfc8388d6ab2d989f4e5"
+    },
+    "spine": {
+      "path": "artwork/spines/024.jpg",
+      "width": 75,
+      "height": 723,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "024",
+      "source_item_id": "8954610021",
+      "edition": "기본",
+      "sha256": "2d02da29fe37b182ca9c1d3979ce35606481dc55718ffea470a52a2657a3bd51"
+    }
+  },
+  "25": {
+    "front": {
+      "path": "artwork/covers/025.jpg",
+      "width": 500,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "025",
+      "source_item_id": "895461003X",
+      "edition": "기본",
+      "sha256": "a4504c43ef5746321667edbf09f02a749ca56631c8217ac51afea957201ba064"
+    },
+    "spine": {
+      "path": "artwork/spines/025.jpg",
+      "width": 59,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "025",
+      "source_item_id": "895461003X",
+      "edition": "기본",
+      "sha256": "4d1a8bca097c3abb81d5812000a8679ec2769f13ed39104d44b1955e4d92d4d5"
+    }
+  },
+  "26": {
+    "front": {
+      "path": "artwork/covers/026.jpg",
+      "width": 500,
+      "height": 743,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "026",
+      "source_item_id": "8954610048",
+      "edition": "기본",
+      "sha256": "8680f6a7c7c4cb620eea20be810b91159504a905b39e5774b0e402a6e6f0ff32"
+    },
+    "spine": {
+      "path": "artwork/spines/026.jpg",
+      "width": 63,
+      "height": 743,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "026",
+      "source_item_id": "8954610048",
+      "edition": "기본",
+      "sha256": "c993b5c9cede877211a9a368e9c092fef3f4b2186e1f87f96c7977bede18e732"
+    }
+  },
+  "27": {
+    "front": {
+      "path": "artwork/covers/027.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "027",
+      "source_item_id": "8954610056",
+      "edition": "기본",
+      "sha256": "aed5a5ccf30179773e82701353e76a6c09ee2661071980c455ba160e9c9f6779"
+    },
+    "spine": {
+      "path": "artwork/spines/027.jpg",
+      "width": 36,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "027",
+      "source_item_id": "8954610056",
+      "edition": "기본",
+      "sha256": "eef9640bd9f3a8d3394f1a4e31f82e0f17238eca1c1908096d5c5f97b0dd42df"
+    }
+  },
+  "28": {
+    "front": {
+      "path": "artwork/covers/028.jpg",
+      "width": 200,
+      "height": 301,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "028",
+      "source_item_id": "8954610064",
+      "edition": "기본",
+      "sha256": "a37c2ad677f0ea0053cc3e30f5d0a5f58617235bbc072e46731049a3b18a10ef"
+    }
+  },
+  "29": {
+    "front": {
+      "path": "artwork/covers/029.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "029",
+      "source_item_id": "8954610072",
+      "edition": "기본",
+      "sha256": "8297c8f924812bb49dc94b7db3c55ae9d20e3af5925ebb597b23d16a2420f482"
+    },
+    "spine": {
+      "path": "artwork/spines/029.jpg",
+      "width": 38,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "029",
+      "source_item_id": "8954610072",
+      "edition": "기본",
+      "sha256": "4b34d61e07c6db75400f2432a7301906f4d00e74875ec56b6971cb09792bdaaf"
+    }
+  },
+  "30": {
+    "front": {
+      "path": "artwork/covers/030.jpg",
+      "width": 500,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "030",
+      "source_item_id": "8954610080",
+      "edition": "기본",
+      "sha256": "693efda98977d8ffce121b6061abb0acf316f851a50b2591794a0b675df1d563"
+    },
+    "spine": {
+      "path": "artwork/spines/030.jpg",
+      "width": 35,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "030",
+      "source_item_id": "8954610080",
+      "edition": "기본",
+      "sha256": "706e979f0a4003c4ab06819130cbef332e73cdb047b7f317eddacf5f03894c94"
+    }
+  },
+  "31": {
+    "front": {
+      "path": "artwork/covers/031.jpg",
+      "width": 500,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "031",
+      "source_item_id": "8954610889",
+      "edition": "기본",
+      "sha256": "da21b291e774e3c497df6289a46668f32a11365b20df7c162ed2bea73f2bb76e"
+    },
+    "spine": {
+      "path": "artwork/spines/031.jpg",
+      "width": 50,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "031",
+      "source_item_id": "8954610889",
+      "edition": "기본",
+      "sha256": "c7fa2c4109c34f5febb598cf060ebc802de318d3b5a0c7e86ab50ab7cdb9decd"
+    }
+  },
+  "32": {
+    "front": {
+      "path": "artwork/covers/032.jpg",
+      "width": 500,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "032",
+      "source_item_id": "8954610935",
+      "edition": "기본",
+      "sha256": "24ac5642606c648c3ec346de75bfca96351966a9bc914c96eac8d16229cf6e57"
+    },
+    "spine": {
+      "path": "artwork/spines/032.jpg",
+      "width": 40,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "032",
+      "source_item_id": "8954610935",
+      "edition": "기본",
+      "sha256": "48749b666bc6a37ef41a35c033ddeb069ac0d682b430c2ec234058acfb4a27d9"
+    }
+  },
+  "33": {
+    "front": {
+      "path": "artwork/covers/033.jpg",
+      "width": 500,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "033",
+      "source_item_id": "8954610897",
+      "edition": "기본",
+      "sha256": "b4164a710caebf9b00883170e6346c082a04c3c898f8a109b4f5835f8b3e57aa"
+    },
+    "spine": {
+      "path": "artwork/spines/033.jpg",
+      "width": 48,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "033",
+      "source_item_id": "8954610897",
+      "edition": "기본",
+      "sha256": "8d2b04c595a8cf58693af2b19bfebcf3dbc9cb45b1f95c0c5757ae69c6aeae61"
+    }
+  },
+  "34": {
+    "front": {
+      "path": "artwork/covers/034.jpg",
+      "width": 500,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "034",
+      "source_item_id": "8954610900",
+      "edition": "기본",
+      "sha256": "f21f285fa097d5a2f0f1f60d6cec664cc105aeae99eadbd8949500156db630bf"
+    },
+    "spine": {
+      "path": "artwork/spines/034.jpg",
+      "width": 52,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "034",
+      "source_item_id": "8954610900",
+      "edition": "기본",
+      "sha256": "3ce6cc7210642862d2453be57e7959551e98c354272dd81c068b5cb29f328225"
+    }
+  },
+  "35": {
+    "front": {
+      "path": "artwork/covers/035.jpg",
+      "width": 500,
+      "height": 720,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "035",
+      "source_item_id": "8954610919",
+      "edition": "기본",
+      "sha256": "8af401282f4241ed44d6678a3870e65c910f8d2c455fd997e4dbeea5f76b5c82"
+    },
+    "spine": {
+      "path": "artwork/spines/035.jpg",
+      "width": 33,
+      "height": 720,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "035",
+      "source_item_id": "8954610919",
+      "edition": "기본",
+      "sha256": "4623a90a2e2010dbc79f2c2ba82794b06d81cc3bf88544d5adc34237b2a86d53"
+    }
+  },
+  "36": {
+    "front": {
+      "path": "artwork/covers/036.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "036",
+      "source_item_id": "8954610943",
+      "edition": "기본",
+      "sha256": "8d43121def8d8b678bcd527cd792ea244de2356e16b691742daee18aa4975e02"
+    },
+    "spine": {
+      "path": "artwork/spines/036.jpg",
+      "width": 89,
+      "height": 713,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "036-hc",
+      "source_item_id": "8954611036",
+      "edition": "양장",
+      "sha256": "ad5488e7f14276a641b8b47cbb387c8e56982f4f886d9225c7d7b7ddda7994ae"
+    }
+  },
+  "37": {
+    "front": {
+      "path": "artwork/covers/037.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "037",
+      "source_item_id": "8954610927",
+      "edition": "기본",
+      "sha256": "548d7499e4b0c7c93dbb74ce17f603de084c4f068d912de990bd8dfda2209406"
+    },
+    "spine": {
+      "path": "artwork/spines/037.jpg",
+      "width": 66,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "037",
+      "source_item_id": "8954610927",
+      "edition": "기본",
+      "sha256": "dac92e340d9608c13d255f3a92caa6f5d9edc7a3fc483a2138848b9584accf46"
+    }
+  },
+  "38": {
+    "front": {
+      "path": "artwork/covers/038.jpg",
+      "width": 500,
+      "height": 731,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "038",
+      "source_item_id": "895461096X",
+      "edition": "기본",
+      "sha256": "74fb57abe5fff8484ce5e0c1a2722ca04219a04e3e23d095bc13a60cd9c0e2ed"
+    },
+    "spine": {
+      "path": "artwork/spines/038.jpg",
+      "width": 37,
+      "height": 731,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "038",
+      "source_item_id": "895461096X",
+      "edition": "기본",
+      "sha256": "7c03744f2d4ad18ca7b5a9f9910ade836e0ba3e5d1e63d6212bc23d96a1b59ba"
+    }
+  },
+  "39": {
+    "front": {
+      "path": "artwork/covers/039.jpg",
+      "width": 500,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "039",
+      "source_item_id": "8954610951",
+      "edition": "기본",
+      "sha256": "3eedc18517a2da05e1936cc2b83131f023c26bcadf17bb32f99bc29572b49c73"
+    },
+    "spine": {
+      "path": "artwork/spines/039.jpg",
+      "width": 36,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "039",
+      "source_item_id": "8954610951",
+      "edition": "기본",
+      "sha256": "b8a357f002e1b302235cd4a0a798f30edd5aba8a95c814922f952baacbf6c8fe"
+    }
+  },
+  "40": {
+    "front": {
+      "path": "artwork/covers/040.jpg",
+      "width": 500,
+      "height": 731,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "040",
+      "source_item_id": "8954611060",
+      "edition": "리커버 특별판",
+      "sha256": "aa0a1cff7efce7f2b3954bc85fe5af75ce3b619cb60c6b94e91978edf261d2c1"
+    }
+  },
+  "41": {
+    "front": {
+      "path": "artwork/covers/041.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "041",
+      "source_item_id": "8954611818",
+      "edition": "기본",
+      "sha256": "9f683b5bb6aa67849993d26f6a45d0e19204fe85da714dd3435739b9cefde18f"
+    }
+  },
+  "42": {
+    "front": {
+      "path": "artwork/covers/042.jpg",
+      "width": 500,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "042",
+      "source_item_id": "8954611826",
+      "edition": "기본",
+      "sha256": "a54f150d47b26e780d6a4a5bd55ecd109ee60fcf1a5e9e342506147cb752274b"
+    },
+    "spine": {
+      "path": "artwork/spines/042.jpg",
+      "width": 34,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "042",
+      "source_item_id": "8954611826",
+      "edition": "기본",
+      "sha256": "0dbdea1db95291b43bb52d4fe7ca764a79d523e40d417cc9b31a992db5913a2f"
+    }
+  },
+  "43": {
+    "front": {
+      "path": "artwork/covers/043.jpg",
+      "width": 500,
+      "height": 732,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "043",
+      "source_item_id": "8954611834",
+      "edition": "기본",
+      "sha256": "d7fe47e3944aba2aae153be445f9e37e306ece1b8d85832c7cfe01d974be3839"
+    }
+  },
+  "44": {
+    "front": {
+      "path": "artwork/covers/044.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "044",
+      "source_item_id": "8954611842",
+      "edition": "기본",
+      "sha256": "1ff84b0f795dcf69d635b421e13c91f9071d882b794ecf7154c769c342fb7844"
+    },
+    "spine": {
+      "path": "artwork/spines/044.jpg",
+      "width": 46,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "044",
+      "source_item_id": "8954611842",
+      "edition": "기본",
+      "sha256": "564c823ad1a40275dfed5e042c6e54eaba7caa7df5e24ad63f285ce9f37d0a07"
+    }
+  },
+  "45": {
+    "front": {
+      "path": "artwork/covers/045.jpg",
+      "width": 500,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "045",
+      "source_item_id": "8954611850",
+      "edition": "기본",
+      "sha256": "672d9d1c4fb804e616bf06cd317a3926c058ee9a15a01f8e3f8705c474344927"
+    },
+    "spine": {
+      "path": "artwork/spines/045.jpg",
+      "width": 46,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "045",
+      "source_item_id": "8954611850",
+      "edition": "기본",
+      "sha256": "2922a8f5bc971b877c3db67d88f4ffbfb5161d5e80515bfc02d3ad9465c72a4a"
+    }
+  },
+  "46": {
+    "front": {
+      "path": "artwork/covers/046.jpg",
+      "width": 500,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "046",
+      "source_item_id": "8954611869",
+      "edition": "기본",
+      "sha256": "ab5c06f87e180135650215cac264f0298c1d1ce6d44183b749a927e37469d87c"
+    },
+    "spine": {
+      "path": "artwork/spines/046.jpg",
+      "width": 32,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "046",
+      "source_item_id": "8954611869",
+      "edition": "기본",
+      "sha256": "54a10ca5bf4103a6ab7d36b4878e1923f5821a9ad95c14a0e673d75358a2b8e0"
+    }
+  },
+  "47": {
+    "front": {
+      "path": "artwork/covers/047.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "047",
+      "source_item_id": "8954611877",
+      "edition": "기본",
+      "sha256": "e256d2c6ee2d905372f8338d7f2de2c65ff27e9de01c1277b7111b822687741e"
+    },
+    "spine": {
+      "path": "artwork/spines/047.jpg",
+      "width": 33,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "047",
+      "source_item_id": "8954611877",
+      "edition": "기본",
+      "sha256": "28519686017d291cd1f1f6c9beda2cb6fbdf71aaf756c87dda1cab437f2ba2d9"
+    }
+  },
+  "48": {
+    "front": {
+      "path": "artwork/covers/048.jpg",
+      "width": 500,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "048",
+      "source_item_id": "8954611885",
+      "edition": "기본",
+      "sha256": "bc261fba2c70536a054d304461bfc77c4d4ec103f7dbbdf36859b3c31494bed0"
+    },
+    "spine": {
+      "path": "artwork/spines/048.jpg",
+      "width": 65,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "048",
+      "source_item_id": "8954611885",
+      "edition": "기본",
+      "sha256": "c134112ea5621a377de271654ccb8851fad3e65b9b8d90fe779a7e64d3bc23f3"
+    }
+  },
+  "49": {
+    "front": {
+      "path": "artwork/covers/049.jpg",
+      "width": 500,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "049",
+      "source_item_id": "8954611893",
+      "edition": "기본",
+      "sha256": "905c2aea9ace7f30ab8a2a75a35d4ccc23c3ac53ba22a96531e22a26e7b8c98f"
+    },
+    "spine": {
+      "path": "artwork/spines/049.jpg",
+      "width": 42,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "049",
+      "source_item_id": "8954611893",
+      "edition": "기본",
+      "sha256": "8b946b8dead5c278be7e6b53a53f0895eed1e5b3716fe7d2c712cd4ee06e8b15"
+    }
+  },
+  "50": {
+    "front": {
+      "path": "artwork/covers/050.jpg",
+      "width": 500,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "050",
+      "source_item_id": "8954611907",
+      "edition": "기본",
+      "sha256": "15c5d6ee3a63a06ea2fe8858d87a0080fbae15e1f6e007b66d27045b2c818c28"
+    },
+    "spine": {
+      "path": "artwork/spines/050.jpg",
+      "width": 30,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "050",
+      "source_item_id": "8954611907",
+      "edition": "기본",
+      "sha256": "4dc91d851dfd74ca6cbe0cc574e331b93282eba4079121b224a9a2f0702f592c"
+    }
+  },
+  "51": {
+    "front": {
+      "path": "artwork/covers/051.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "051",
+      "source_item_id": "8954613071",
+      "edition": "기본",
+      "sha256": "343c9098600d65d2857f36804f9c7dbd4a70aa78b0f3db16431b435f788032a1"
+    },
+    "spine": {
+      "path": "artwork/spines/051.jpg",
+      "width": 47,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "051",
+      "source_item_id": "8954613071",
+      "edition": "기본",
+      "sha256": "3d071f9ae7b0dc28ba288a79f0a8b51a4c12df17d8b24b76a9e5a872389dba9a"
+    }
+  },
+  "52": {
+    "front": {
+      "path": "artwork/covers/052.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "052",
+      "source_item_id": "895461308X",
+      "edition": "기본",
+      "sha256": "f3e7432c33b2e39fbea121a9af6d1b1317c551ab0cd91c8c0cbb0291c212fdfa"
+    },
+    "spine": {
+      "path": "artwork/spines/052.jpg",
+      "width": 53,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "052",
+      "source_item_id": "895461308X",
+      "edition": "기본",
+      "sha256": "1a629c8b9ce313a32d8be7cc1c446863043ae290bd6795a06e1fec25180fe012"
+    }
+  },
+  "53": {
+    "front": {
+      "path": "artwork/covers/053.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "053",
+      "source_item_id": "8954613098",
+      "edition": "기본",
+      "sha256": "893d4c09a9d1d59b879b2fcadceb1074478c59f48662931971b38f5d81df8de2"
+    },
+    "spine": {
+      "path": "artwork/spines/053.jpg",
+      "width": 45,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "053-hc",
+      "source_item_id": "8954613195",
+      "edition": "양장",
+      "sha256": "329d893fd50d143098054e29cf41ac0abe7e78b32797d5a2bb5c0fc4927d22ce"
+    }
+  },
+  "54": {
+    "front": {
+      "path": "artwork/covers/054.jpg",
+      "width": 500,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "054",
+      "source_item_id": "8954613144",
+      "edition": "기본",
+      "sha256": "f5d9731a7d80aee046d9c97e00f92ba705fecd6e33b525c4469e035316e0005f"
+    },
+    "spine": {
+      "path": "artwork/spines/054.jpg",
+      "width": 63,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "054",
+      "source_item_id": "8954613144",
+      "edition": "기본",
+      "sha256": "62c06cfe32dafec4694fc85d539fc50f28e54c513b15889a64afcc61502ac835"
+    }
+  },
+  "55": {
+    "front": {
+      "path": "artwork/covers/055.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "055",
+      "source_item_id": "895461311X",
+      "edition": "기본",
+      "sha256": "a422d5f8646a5c54b16daa8e43f8937e51d2f775684fc8495251ffce6f152e5b"
+    },
+    "spine": {
+      "path": "artwork/spines/055.jpg",
+      "width": 30,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "055",
+      "source_item_id": "895461311X",
+      "edition": "기본",
+      "sha256": "d4b5a157a044c435a463f7e9efc77ff7bbaa4839980b6ff0b4e6cfaf87ee8a35"
+    }
+  },
+  "56": {
+    "front": {
+      "path": "artwork/covers/056.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "056",
+      "source_item_id": "8954613128",
+      "edition": "기본",
+      "sha256": "b0ea323be8155196730c5bfd6954e4c9208ada347cfbbebef215a9cb1a916e20"
+    },
+    "spine": {
+      "path": "artwork/spines/056.jpg",
+      "width": 49,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "056",
+      "source_item_id": "8954613128",
+      "edition": "기본",
+      "sha256": "bd1d878b150369da011869cadd0f0b31352f05ab36847298c482886a1fd7178a"
+    }
+  },
+  "57": {
+    "front": {
+      "path": "artwork/covers/057.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "057",
+      "source_item_id": "8954613136",
+      "edition": "기본",
+      "sha256": "8bdc83602576bd5975df65bf57e0ce17b5b70fb85254478428b9dd9ef2680a3d"
+    },
+    "spine": {
+      "path": "artwork/spines/057.jpg",
+      "width": 41,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "057",
+      "source_item_id": "8954613136",
+      "edition": "기본",
+      "sha256": "d94e0be3d945fb9de6ad7097e7258e2603b9bd3278c2706fb2e7946d1027b470"
+    }
+  },
+  "58": {
+    "front": {
+      "path": "artwork/covers/058.jpg",
+      "width": 500,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "058",
+      "source_item_id": "8954613101",
+      "edition": "기본",
+      "sha256": "2240bf1cc7dd305f37217ae518cc3cf0d34790ce51a7530fd2596f184ca7bf33"
+    },
+    "spine": {
+      "path": "artwork/spines/058.jpg",
+      "width": 39,
+      "height": 740,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "058",
+      "source_item_id": "8954613101",
+      "edition": "기본",
+      "sha256": "f47da52f927c6e4855a823268369809ebb97b872f5f5cbc615c456420d701e50"
+    }
+  },
+  "59": {
+    "front": {
+      "path": "artwork/covers/059.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "059",
+      "source_item_id": "8954613152",
+      "edition": "기본",
+      "sha256": "4d20def2d961a37f66ae8185aa01823cea78d1c40385c0c6446aa6786ee7ae58"
+    },
+    "spine": {
+      "path": "artwork/spines/059.jpg",
+      "width": 65,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "059",
+      "source_item_id": "8954613152",
+      "edition": "기본",
+      "sha256": "b450e6ad68afee0e787aac54370b71103656ab04c1a387a7c12601843c68c53f"
+    }
+  },
+  "60": {
+    "front": {
+      "path": "artwork/covers/060.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "060",
+      "source_item_id": "8954613160",
+      "edition": "기본",
+      "sha256": "861a561e7aa634ae76d96e374bab6a881298536870fadc527f2aea76fc945d6e"
+    },
+    "spine": {
+      "path": "artwork/spines/060.jpg",
+      "width": 67,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "060",
+      "source_item_id": "8954613160",
+      "edition": "기본",
+      "sha256": "d7ef14ed54356f034188ecbed3e647e3fba959618ce7b3abeeb619a037318c5a"
+    }
+  },
+  "61": {
+    "front": {
+      "path": "artwork/covers/061.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "061",
+      "source_item_id": "8954613896",
+      "edition": "기본",
+      "sha256": "33ac4d17b569fd4dbc63ec04e56ff0f0f036bd522fe43d8f183858ec09fab371"
+    },
+    "spine": {
+      "path": "artwork/spines/061.jpg",
+      "width": 40,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "061",
+      "source_item_id": "8954613896",
+      "edition": "기본",
+      "sha256": "9cc000ab15c0f174178f7685355c8f5ee124e1e9e0f09973d85a1743217269de"
+    }
+  },
+  "62": {
+    "front": {
+      "path": "artwork/covers/062.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "062",
+      "source_item_id": "895461390X",
+      "edition": "기본",
+      "sha256": "429d979e3000fd2cce191088216108068de80a61f60d7dec6abdda78895ec2ae"
+    },
+    "spine": {
+      "path": "artwork/spines/062.jpg",
+      "width": 44,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "062",
+      "source_item_id": "895461390X",
+      "edition": "기본",
+      "sha256": "c2ea99b5d4c380a75be925582a3f2ff727fdf418ed8ecfbf755126e22b4645aa"
+    }
+  },
+  "63": {
+    "front": {
+      "path": "artwork/covers/063.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "063",
+      "source_item_id": "8954613918",
+      "edition": "기본",
+      "sha256": "69dca57172239378ff4d7765f20a3a27c3d73827eddfd66cb66d09c1dd4edbb1"
+    },
+    "spine": {
+      "path": "artwork/spines/063.jpg",
+      "width": 53,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "063",
+      "source_item_id": "8954613918",
+      "edition": "기본",
+      "sha256": "cc5dc95362b7eec3179e6a48826c8daea331696503fa6c352433f231805d9a61"
+    }
+  },
+  "64": {
+    "front": {
+      "path": "artwork/covers/064.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "064",
+      "source_item_id": "8954613926",
+      "edition": "기본",
+      "sha256": "11d63d858b093634be5af654565d5597cccb9d6b80b53f7284e391357eaa1d30"
+    },
+    "spine": {
+      "path": "artwork/spines/064.jpg",
+      "width": 69,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "064",
+      "source_item_id": "8954613926",
+      "edition": "기본",
+      "sha256": "ad337b2410f21477080eadd4e2e8d33b096ead74cecddb397b749f8dc9967761"
+    }
+  },
+  "65": {
+    "front": {
+      "path": "artwork/covers/065.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "065",
+      "source_item_id": "8954613934",
+      "edition": "기본",
+      "sha256": "95cd32451b4fca349ba66f24ec68f1a3e5ec3d38aba426a7ede3714c25e5d3e9"
+    },
+    "spine": {
+      "path": "artwork/spines/065.jpg",
+      "width": 47,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "065",
+      "source_item_id": "8954613934",
+      "edition": "기본",
+      "sha256": "f29f33a3dc040f41c1cc6f05bef78d9531283e200a4c3c821863b4f0fbcbd9f4"
+    }
+  },
+  "66": {
+    "front": {
+      "path": "artwork/covers/066.jpg",
+      "width": 500,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "066",
+      "source_item_id": "8954613942",
+      "edition": "기본",
+      "sha256": "37d2740fa3857f5db66cba0ee8dd392e59523bce294e19ebe468c0aee4118c02"
+    },
+    "spine": {
+      "path": "artwork/spines/066.jpg",
+      "width": 39,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "066",
+      "source_item_id": "8954613942",
+      "edition": "기본",
+      "sha256": "1bc38afeb507fb53077c9dda561578769702420ef12b2ac4ca57980068798e7c"
+    }
+  },
+  "67": {
+    "front": {
+      "path": "artwork/covers/067.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "067",
+      "source_item_id": "8954613950",
+      "edition": "기본",
+      "sha256": "b7e830d034f02bd595f6c3761ec7d6fce1ea159453a73b7d411cfb5ce73d3c26"
+    },
+    "spine": {
+      "path": "artwork/spines/067.jpg",
+      "width": 39,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "067",
+      "source_item_id": "8954613950",
+      "edition": "기본",
+      "sha256": "6667ce40eeb803ddf222867eff8dd57c918a5e28236369673e803a883cade55d"
+    }
+  },
+  "68": {
+    "front": {
+      "path": "artwork/covers/068.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "068",
+      "source_item_id": "8954613969",
+      "edition": "기본",
+      "sha256": "7c3bd43aeca3cc11477c1e506dee982b458ff946fb85fa8b467f4925fbab5206"
+    },
+    "spine": {
+      "path": "artwork/spines/068.jpg",
+      "width": 33,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "068",
+      "source_item_id": "8954613969",
+      "edition": "기본",
+      "sha256": "782b2f942c234b825d9052d3e393d33d029ae5ed53f8bc3a3c9185e57c654187"
+    }
+  },
+  "69": {
+    "front": {
+      "path": "artwork/covers/069.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "069",
+      "source_item_id": "8954613977",
+      "edition": "기본",
+      "sha256": "e8ccc3abe06eabd84dba888f092664b116dab0b54881ec33b3c4ea4b3c2366e1"
+    },
+    "spine": {
+      "path": "artwork/spines/069.jpg",
+      "width": 35,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "069",
+      "source_item_id": "8954613977",
+      "edition": "기본",
+      "sha256": "d68b0ebd192b49cfb359b2aafdcee206fa3ef1ee43add2a2e442a9b9cf298bca"
+    }
+  },
+  "70": {
+    "front": {
+      "path": "artwork/covers/070.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "070",
+      "source_item_id": "8954613985",
+      "edition": "기본",
+      "sha256": "3aa11f64107633b243706b41f44cdf4a1cc77299d54d62e0e9b7fec69bc8548b"
+    },
+    "spine": {
+      "path": "artwork/spines/070.jpg",
+      "width": 60,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "070",
+      "source_item_id": "8954613985",
+      "edition": "기본",
+      "sha256": "22a5c10c8f7547081d162fd3bdf187c00f373d3e9c2c6ec6ccc516a188d1d9aa"
+    }
+  },
+  "71": {
+    "front": {
+      "path": "artwork/covers/071.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "071",
+      "source_item_id": "8954614787",
+      "edition": "기본",
+      "sha256": "6d985f7d65ac219d2671e423da92f9989e69a6819f56c6699d40ca7bbe0c8d66"
+    },
+    "spine": {
+      "path": "artwork/spines/071.jpg",
+      "width": 38,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "071",
+      "source_item_id": "8954614787",
+      "edition": "기본",
+      "sha256": "514b100a451b366eb45a98d95cfac80a2f2d481d86cce5a733a3933904d2b6c9"
+    }
+  },
+  "72": {
+    "front": {
+      "path": "artwork/covers/072.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "072",
+      "source_item_id": "8954614841",
+      "edition": "기본",
+      "sha256": "877ed5beddc906162e88ee7e972d2c92c6931f72f3913f071d1536735a331d3e"
+    },
+    "spine": {
+      "path": "artwork/spines/072.jpg",
+      "width": 89,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "072",
+      "source_item_id": "8954614841",
+      "edition": "기본",
+      "sha256": "86401af82d281a7f3a4e3ccf37fa5b2db46d4325c0022b11bd33cb10655f3ef5"
+    }
+  },
+  "73": {
+    "front": {
+      "path": "artwork/covers/073.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "073",
+      "source_item_id": "8954614817",
+      "edition": "기본",
+      "sha256": "c4d7bcfe16a2bc5f3d244798c6d0135a474e1a89e043482d30135bf122e5f64b"
+    },
+    "spine": {
+      "path": "artwork/spines/073.jpg",
+      "width": 38,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "073",
+      "source_item_id": "8954614817",
+      "edition": "기본",
+      "sha256": "7c8f499d23580a6040cd2f572763b837f30e4bac66e38eff72361d18fb925881"
+    }
+  },
+  "74": {
+    "front": {
+      "path": "artwork/covers/074.jpg",
+      "width": 500,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "074",
+      "source_item_id": "895461485X",
+      "edition": "기본",
+      "sha256": "32933d575c9a3a27a35e831534a5bd02623005d34a931be9f0253cd7043cb3ca"
+    },
+    "spine": {
+      "path": "artwork/spines/074.jpg",
+      "width": 54,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "074-hc",
+      "source_item_id": "8954614930",
+      "edition": "양장",
+      "sha256": "7b6186dabb37217cf4e43efd5ed7bc3261828c00351a21554ac2e27ee0dd4025"
+    }
+  },
+  "75": {
+    "front": {
+      "path": "artwork/covers/075.jpg",
+      "width": 500,
+      "height": 756,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "075",
+      "source_item_id": "8954614795",
+      "edition": "기본",
+      "sha256": "59c8b3364673ca4a1753e64f7e7fad02436543496186c7e135bf5190926d7a6e"
+    },
+    "spine": {
+      "path": "artwork/spines/075.jpg",
+      "width": 66,
+      "height": 756,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "075",
+      "source_item_id": "8954614795",
+      "edition": "기본",
+      "sha256": "295ca9e5489bd03b1a09c11e3ebc58e621220af7ca611556737949626644cb07"
+    }
+  },
+  "76": {
+    "front": {
+      "path": "artwork/covers/076.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "076",
+      "source_item_id": "8954614825",
+      "edition": "기본",
+      "sha256": "88b8844ba615827b6675b7eb1025316742fc95397063ebebe58c867f400a7ba6"
+    }
+  },
+  "77": {
+    "front": {
+      "path": "artwork/covers/077.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "077",
+      "source_item_id": "8954615643",
+      "edition": "기본",
+      "sha256": "485bcfc054072f770484666265c9697a3bab98ebabb31e1b62f641afc9e47bb8"
+    },
+    "spine": {
+      "path": "artwork/spines/077.jpg",
+      "width": 78,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "077",
+      "source_item_id": "8954615643",
+      "edition": "기본",
+      "sha256": "e802d8f252bc8d20597470ae7a465ae5ee9d78e91684f8ccae5e475def616344"
+    }
+  },
+  "78": {
+    "front": {
+      "path": "artwork/covers/078.jpg",
+      "width": 500,
+      "height": 759,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "078",
+      "source_item_id": "895461566X",
+      "edition": "기본",
+      "sha256": "b416702d1d486015c9dbad830efe3bc969bbee270d269d02873b635cdc5ce452"
+    },
+    "spine": {
+      "path": "artwork/spines/078.jpg",
+      "width": 34,
+      "height": 759,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "078",
+      "source_item_id": "895461566X",
+      "edition": "기본",
+      "sha256": "7f6d69f570ec2ade2204268541737f85812caaf0da759c64db35c72d4e3106f0"
+    }
+  },
+  "79": {
+    "front": {
+      "path": "artwork/covers/079.jpg",
+      "width": 500,
+      "height": 764,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "079",
+      "source_item_id": "8954615341",
+      "edition": "기본",
+      "sha256": "691de0ad175b08e436c81741695e5886b1bdc18260f6bf0a7882aa78f2ea82b1"
+    },
+    "spine": {
+      "path": "artwork/spines/079.jpg",
+      "width": 74,
+      "height": 764,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "079",
+      "source_item_id": "8954615341",
+      "edition": "기본",
+      "sha256": "20a8f53600131910ab9e63187a26d787e7fceafd8700453b97eec8c53ff7cb7e"
+    }
+  },
+  "80": {
+    "front": {
+      "path": "artwork/covers/080.jpg",
+      "width": 500,
+      "height": 788,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "080",
+      "source_item_id": "895461535X",
+      "edition": "기본",
+      "sha256": "018815939e2b155d1f447afc3dd4177063f1ea5250f28a6b2333b989b97809ff"
+    }
+  },
+  "81": {
+    "front": {
+      "path": "artwork/covers/081.jpg",
+      "width": 500,
+      "height": 758,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "081",
+      "source_item_id": "8954616828",
+      "edition": "기본",
+      "sha256": "ee3c736ed7d8628719c8fcc9273044afac4f42eefaff0ed3b2aa69fbf99c5a53"
+    },
+    "spine": {
+      "path": "artwork/spines/081.jpg",
+      "width": 53,
+      "height": 758,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "081",
+      "source_item_id": "8954616828",
+      "edition": "기본",
+      "sha256": "b6f4456b4b4202f665c6292e39d08339a513bfec3b7b198922acd489f2df54e7"
+    }
+  },
+  "82": {
+    "front": {
+      "path": "artwork/covers/082.jpg",
+      "width": 500,
+      "height": 743,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "082",
+      "source_item_id": "8954616836",
+      "edition": "기본",
+      "sha256": "2fbeb83442ee52e902a61e6abb43387f83d234b3404555a296cf30d7093fe969"
+    },
+    "spine": {
+      "path": "artwork/spines/082.jpg",
+      "width": 34,
+      "height": 743,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "082",
+      "source_item_id": "8954616836",
+      "edition": "기본",
+      "sha256": "92654aae80e3164b28cb5b13be94176095570d92de7827cb5044b0901c3bc230"
+    }
+  },
+  "83": {
+    "front": {
+      "path": "artwork/covers/083.jpg",
+      "width": 500,
+      "height": 779,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "083",
+      "source_item_id": "8954616852",
+      "edition": "기본",
+      "sha256": "f0e48c5a194579aade461a9be362604028cf90cfc182de626540ee874a1382ed"
+    },
+    "spine": {
+      "path": "artwork/spines/083.jpg",
+      "width": 62,
+      "height": 779,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "083",
+      "source_item_id": "8954616852",
+      "edition": "기본",
+      "sha256": "fa65e80e881672796eeedab19c908469ed8397c1f9e1f90d4f8966e2a9e2a1f9"
+    }
+  },
+  "84": {
+    "front": {
+      "path": "artwork/covers/084.jpg",
+      "width": 500,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "084",
+      "source_item_id": "8954616860",
+      "edition": "기본",
+      "sha256": "10c62dc82017b745cc3d3a2acf84de21d63d9359f30da4c49817273406f075cd"
+    },
+    "spine": {
+      "path": "artwork/spines/084.jpg",
+      "width": 52,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "084",
+      "source_item_id": "8954616860",
+      "edition": "기본",
+      "sha256": "3673aa8e30c97d55b77a2d74120a457acbe75141c350fe93cc71599b59e7ed59"
+    }
+  },
+  "85": {
+    "front": {
+      "path": "artwork/covers/085.jpg",
+      "width": 500,
+      "height": 761,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "085",
+      "source_item_id": "8954616844",
+      "edition": "기본",
+      "sha256": "e59bdbaff8263d21bd609601063a245b6962a2012fb4a80152aa248b5137e28a"
+    },
+    "spine": {
+      "path": "artwork/spines/085.jpg",
+      "width": 42,
+      "height": 761,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "085",
+      "source_item_id": "8954616844",
+      "edition": "기본",
+      "sha256": "327293d0c26c0d1a28213ff26d3c92566b33bdce90b7940b505b927afe50a9e5"
+    }
+  },
+  "86": {
+    "front": {
+      "path": "artwork/covers/086.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "086",
+      "source_item_id": "8954614809",
+      "edition": "기본",
+      "sha256": "f86daff1ae5551665edc099ac6303cf65f6cc9126c18edc7ee0225293d4866c2"
+    },
+    "spine": {
+      "path": "artwork/spines/086.jpg",
+      "width": 84,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "086",
+      "source_item_id": "8954614809",
+      "edition": "기본",
+      "sha256": "da1d46beb8539636768ca7f47804a038c9eb5d0c8400a04bd31c9f30df40f9da"
+    }
+  },
+  "87": {
+    "front": {
+      "path": "artwork/covers/087.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "087",
+      "source_item_id": "8954616879",
+      "edition": "기본",
+      "sha256": "955ba05f5b3003a700e8a9e6cde77dde07c9c161e67dc491c9f62ffe69deed3b"
+    },
+    "spine": {
+      "path": "artwork/spines/087.jpg",
+      "width": 70,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "087",
+      "source_item_id": "8954616879",
+      "edition": "기본",
+      "sha256": "582b7ec8e350d9494fa9e48c7b357258e5985aea312e921afa7f3683848da7eb"
+    }
+  },
+  "88": {
+    "front": {
+      "path": "artwork/covers/088.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "088",
+      "source_item_id": "8954616887",
+      "edition": "기본",
+      "sha256": "14dde5eca535c4a5e87a88cbfddd686cbd81da3017e57d6a79bd10a64080c5dc"
+    },
+    "spine": {
+      "path": "artwork/spines/088.jpg",
+      "width": 69,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "088",
+      "source_item_id": "8954616887",
+      "edition": "기본",
+      "sha256": "3f4d270c916d85558cc4d0662a5a060bd79061341fe3c50927c768ea87c31e71"
+    }
+  },
+  "89": {
+    "front": {
+      "path": "artwork/covers/089.jpg",
+      "width": 500,
+      "height": 756,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "089",
+      "source_item_id": "8954616895",
+      "edition": "기본",
+      "sha256": "98df177a2d4e875618dbb51d560f09c7248bb13770a9943b732e858a7dc6cc40"
+    },
+    "spine": {
+      "path": "artwork/spines/089.jpg",
+      "width": 34,
+      "height": 756,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "089",
+      "source_item_id": "8954616895",
+      "edition": "기본",
+      "sha256": "491c012c2c48ac770e5b626e1a15d6661431a82819dd9b8c23d2151c08e1629c"
+    }
+  },
+  "90": {
+    "front": {
+      "path": "artwork/covers/090.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "090",
+      "source_item_id": "8954616909",
+      "edition": "기본",
+      "sha256": "7324309668c94e2d00c9994b8986888f99aae4387e4cc12e9dc1a57cffc8b767"
+    },
+    "spine": {
+      "path": "artwork/spines/090.jpg",
+      "width": 61,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "090",
+      "source_item_id": "8954616909",
+      "edition": "기본",
+      "sha256": "8930fe3e4866099664a0ab7998a59a7923cc64248cec431f175c5a891fba8258"
+    }
+  },
+  "91": {
+    "front": {
+      "path": "artwork/covers/091.jpg",
+      "width": 500,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "091",
+      "source_item_id": "8954617298",
+      "edition": "기본",
+      "sha256": "9606a3ba0bdeb35fbbf9e0f7c2b2e3c9672326518a2fa6eafcfbcdd4e42c2456"
+    },
+    "spine": {
+      "path": "artwork/spines/091.jpg",
+      "width": 28,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "091",
+      "source_item_id": "8954617298",
+      "edition": "기본",
+      "sha256": "9302fb24591d5bba387f925e6feb4422f73f5c0e057517ce7ae3f73ba63d7037"
+    }
+  },
+  "92": {
+    "front": {
+      "path": "artwork/covers/092.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "092",
+      "source_item_id": "8954618014",
+      "edition": "기본",
+      "sha256": "06daa23a3df2c81abd6ccabca14d7dfc54c0d65eae442278778b3cb91108b597"
+    },
+    "spine": {
+      "path": "artwork/spines/092.jpg",
+      "width": 30,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "092",
+      "source_item_id": "8954618014",
+      "edition": "기본",
+      "sha256": "cb93863411e298f161821514844bb369a408997cd20f090c83138149d7f55698"
+    }
+  },
+  "93": {
+    "front": {
+      "path": "artwork/covers/093.jpg",
+      "width": 500,
+      "height": 784,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "093",
+      "source_item_id": "8954618049",
+      "edition": "기본",
+      "sha256": "033918008d81e9b6b48bb853e33461fb9c419329713c01347a1318d33310fced"
+    },
+    "spine": {
+      "path": "artwork/spines/093.jpg",
+      "width": 30,
+      "height": 784,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "093",
+      "source_item_id": "8954618049",
+      "edition": "기본",
+      "sha256": "c328a452768f7bd14e0871614324e637df302c7155c66fd1520bcf8f4b429790"
+    }
+  },
+  "94": {
+    "front": {
+      "path": "artwork/covers/094.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "094",
+      "source_item_id": "8954618375",
+      "edition": "기본",
+      "sha256": "79010bfa786c1eba63d52c76b0ed072728a26a09941c4dcea31345d649caa918"
+    },
+    "spine": {
+      "path": "artwork/spines/094.jpg",
+      "width": 49,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "094",
+      "source_item_id": "8954618375",
+      "edition": "기본",
+      "sha256": "ee5e0fe9bbecdbd18b44e4cb43e7e640033e3f64dc2e43884c71342efa69fb3d"
+    }
+  },
+  "95": {
+    "front": {
+      "path": "artwork/covers/095.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "095",
+      "source_item_id": "8954618022",
+      "edition": "기본",
+      "sha256": "11f0df73ff21cf207799161278f00c5133324a69120cf16c4fc263fe0f3d9060"
+    },
+    "spine": {
+      "path": "artwork/spines/095.jpg",
+      "width": 52,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "095",
+      "source_item_id": "8954618022",
+      "edition": "기본",
+      "sha256": "00728145569fbb5c31c03e6ffa2736c90bc646c6da8c27e2ba28651a24d9a3e1"
+    }
+  },
+  "96": {
+    "front": {
+      "path": "artwork/covers/096.jpg",
+      "width": 500,
+      "height": 764,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "096",
+      "source_item_id": "8954618057",
+      "edition": "기본",
+      "sha256": "4d22e6c7894b705a957e0ed7bc8e5aa8c33ee5f6288b499ec4911c01f0b94fa8"
+    },
+    "spine": {
+      "path": "artwork/spines/096.jpg",
+      "width": 55,
+      "height": 764,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "096",
+      "source_item_id": "8954618057",
+      "edition": "기본",
+      "sha256": "bdae1df752cf9d1607eeadbb61ad579ce378f7aa151b6057541ebbd0ce0aafdd"
+    }
+  },
+  "97": {
+    "front": {
+      "path": "artwork/covers/097.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "097",
+      "source_item_id": "8954619142",
+      "edition": "양장",
+      "sha256": "1a6cc1aa3cfd923afdf208cd277e28a108ab925ce8dbad14794dcfac15661478"
+    }
+  },
+  "98": {
+    "front": {
+      "path": "artwork/covers/098.jpg",
+      "width": 500,
+      "height": 794,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "098",
+      "source_item_id": "8954619177",
+      "edition": "기본",
+      "sha256": "24817093499e8b93fe2b853ce4f07d8a40ae55a6995a2d376cdd07213305cf74"
+    },
+    "spine": {
+      "path": "artwork/spines/098.jpg",
+      "width": 92,
+      "height": 794,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "098",
+      "source_item_id": "8954619177",
+      "edition": "기본",
+      "sha256": "bec8d8c2d0f035e43f61f921c51e11f607e28c18930e62a2347dc36feda41972"
+    }
+  },
+  "99": {
+    "front": {
+      "path": "artwork/covers/099.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "099",
+      "source_item_id": "K752036972",
+      "edition": "기본",
+      "sha256": "d9ec007ded7cc239984e7be593c65acc4b171a16abc4507d9d25935f7d9f282a"
+    },
+    "spine": {
+      "path": "artwork/spines/099.jpg",
+      "width": 29,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "099",
+      "source_item_id": "K752036972",
+      "edition": "기본",
+      "sha256": "ffcabcd36f8b4022aedb9cd340e23e46ea1436d7dfc0aea34389e6913a9e1ec9"
+    }
+  },
+  "100": {
+    "front": {
+      "path": "artwork/covers/100.jpg",
+      "width": 500,
+      "height": 712,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "100",
+      "source_item_id": "895461955X",
+      "edition": "기본",
+      "sha256": "74ac62ea972eaa6aeb80b7fb36f79e0e04667136d36031bbc73e2533641113a3"
+    },
+    "spine": {
+      "path": "artwork/spines/100.jpg",
+      "width": 83,
+      "height": 712,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "100",
+      "source_item_id": "895461955X",
+      "edition": "기본",
+      "sha256": "ed73b6380e3efd669c2c47db19899b58c94aac3e5ce5d5d0bf58b3d1ca3d478b"
+    }
+  },
+  "101": {
+    "front": {
+      "path": "artwork/covers/101.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "101",
+      "source_item_id": "8954620140",
+      "edition": "기본",
+      "sha256": "718567b8a89cfd9eea272ec23cddaa95963d9adb991fbed15445b556a71cda03"
+    },
+    "spine": {
+      "path": "artwork/spines/101.jpg",
+      "width": 30,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "101",
+      "source_item_id": "8954620140",
+      "edition": "기본",
+      "sha256": "77eed0b8b4bd96e6098ae5160d1933918c884b2b4a56da9358b86e8e9882ea82"
+    }
+  },
+  "102": {
+    "front": {
+      "path": "artwork/covers/102.jpg",
+      "width": 500,
+      "height": 722,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "102",
+      "source_item_id": "K992036630",
+      "edition": "기본",
+      "sha256": "4f81e89a8bfa4cbab1771a822cb71f0bdef53767f5488205d8e6b3244b3ddd1c"
+    },
+    "spine": {
+      "path": "artwork/spines/102.jpg",
+      "width": 34,
+      "height": 722,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "102",
+      "source_item_id": "K992036630",
+      "edition": "기본",
+      "sha256": "4bee41658da51b4fc5bfbd871b931f66bd8ec6c346c1202d1f1378a0a501918b"
+    }
+  },
+  "103": {
+    "front": {
+      "path": "artwork/covers/103.jpg",
+      "width": 500,
+      "height": 731,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "103",
+      "source_item_id": "8954620256",
+      "edition": "기본",
+      "sha256": "badda15be098aaa70b6e0d64a096f85a3ef9efe82c8461352b01512690baa53f"
+    },
+    "spine": {
+      "path": "artwork/spines/103.jpg",
+      "width": 73,
+      "height": 731,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "103",
+      "source_item_id": "8954620256",
+      "edition": "기본",
+      "sha256": "eb2e966fc73bcea934ae101af889fe5fa480e2efa8aacf84451a8583dbd3d284"
+    }
+  },
+  "104": {
+    "front": {
+      "path": "artwork/covers/104.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "104",
+      "source_item_id": "8954620183",
+      "edition": "기본",
+      "sha256": "f5cfcd194614e55770933d5abb6de21a7a2c76948c85df94cd0362c643e4c96a"
+    }
+  },
+  "105": {
+    "front": {
+      "path": "artwork/covers/105.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "105",
+      "source_item_id": "8954620434",
+      "edition": "기본",
+      "sha256": "0ac7527f245e52005c2278f818e2b2b06cec07c225c7a7dcbb5d8056057ad51d"
+    },
+    "spine": {
+      "path": "artwork/spines/105.jpg",
+      "width": 75,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "105",
+      "source_item_id": "8954620434",
+      "edition": "기본",
+      "sha256": "c9d9d62c67259ea2034a8da5ded064b12463804398b7f32a1e3e31d89729a8c7"
+    }
+  },
+  "106": {
+    "front": {
+      "path": "artwork/covers/106.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "106",
+      "source_item_id": "8954699510",
+      "edition": "기본",
+      "sha256": "36b7f94cff8ca898cabd110c32c2b25d7a2a108460f7cc9d6d86788cded78ded"
+    },
+    "spine": {
+      "path": "artwork/spines/106.jpg",
+      "width": 60,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "106",
+      "source_item_id": "8954699510",
+      "edition": "기본",
+      "sha256": "6c0fe17b17866667a1b8d8d9aef3754ea8ff35372cf2220350171febe7d933a4"
+    }
+  },
+  "107": {
+    "front": {
+      "path": "artwork/covers/107.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "107",
+      "source_item_id": "8954699529",
+      "edition": "기본",
+      "sha256": "7d421d9e386a5672516663d1ff420b0e4465b8f79117078b31d42a167b322d40"
+    },
+    "spine": {
+      "path": "artwork/spines/107.jpg",
+      "width": 60,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "107",
+      "source_item_id": "8954699529",
+      "edition": "기본",
+      "sha256": "9a37b892e2487ef93a8aee356b2a60438d119b7ef8e868beb7eea35d23c25ff9"
+    }
+  },
+  "108": {
+    "front": {
+      "path": "artwork/covers/108.jpg",
+      "width": 500,
+      "height": 730,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "108",
+      "source_item_id": "8954621252",
+      "edition": "기본",
+      "sha256": "044b301e7090a571a3e22fba618e71796da026e672aefec70e93c9cd04be00bf"
+    },
+    "spine": {
+      "path": "artwork/spines/108.jpg",
+      "width": 53,
+      "height": 730,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "108",
+      "source_item_id": "8954621252",
+      "edition": "기본",
+      "sha256": "1941a6b8d177551b0d6f484017d0095745b74585bb5305d91fd491be848ec174"
+    }
+  },
+  "109": {
+    "front": {
+      "path": "artwork/covers/109.jpg",
+      "width": 500,
+      "height": 726,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "109",
+      "source_item_id": "8954621260",
+      "edition": "기본",
+      "sha256": "8fa5bbfb6a7a9df5ebcbe716cc6e085837f358d85e97c44890deef46bcd92266"
+    },
+    "spine": {
+      "path": "artwork/spines/109.jpg",
+      "width": 58,
+      "height": 726,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "109",
+      "source_item_id": "8954621260",
+      "edition": "기본",
+      "sha256": "497dfe525239c8c36cddd515112d3840b84b9c90a0947b5166972f32209875a8"
+    }
+  },
+  "110": {
+    "front": {
+      "path": "artwork/covers/110.jpg",
+      "width": 500,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "110",
+      "source_item_id": "8954621880",
+      "edition": "기본",
+      "sha256": "55d60a9a3c3b4ceaa4b6062a8b2e65da9145e75a679ad5d3503af81200026ae9"
+    },
+    "spine": {
+      "path": "artwork/spines/110.jpg",
+      "width": 55,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "110",
+      "source_item_id": "8954621880",
+      "edition": "기본",
+      "sha256": "94fbb8eaa979ba85c2838406cb87fb4cde26eb96ca4d1a87c8f786cf29ddadac"
+    }
+  },
+  "111": {
+    "front": {
+      "path": "artwork/covers/111.jpg",
+      "width": 500,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "111",
+      "source_item_id": "8954622291",
+      "edition": "기본",
+      "sha256": "80f0cbf8e34a06127bc7a40ebcb88620100ee6a44e004572a7841558e1df3138"
+    },
+    "spine": {
+      "path": "artwork/spines/111.jpg",
+      "width": 49,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "111",
+      "source_item_id": "8954622291",
+      "edition": "기본",
+      "sha256": "2d7a20778915dab3fabe0fa10839d7b5afb85b7f0e428c4d9db49fe8b6ec2df7"
+    }
+  },
+  "112": {
+    "front": {
+      "path": "artwork/covers/112.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "112",
+      "source_item_id": "8954623190",
+      "edition": "기본",
+      "sha256": "4ea2949c9b1d0f12a8aa4d8ba6cf6c347df395a32ba15d3853cce3157425c950"
+    },
+    "spine": {
+      "path": "artwork/spines/112.jpg",
+      "width": 59,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "112",
+      "source_item_id": "8954623190",
+      "edition": "기본",
+      "sha256": "b16ccb7469439d644fbbb3eca081008991d38b1a26cf1ef58eb9a2ea7a80502a"
+    }
+  },
+  "113": {
+    "front": {
+      "path": "artwork/covers/113.jpg",
+      "width": 500,
+      "height": 727,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "113",
+      "source_item_id": "8954622755",
+      "edition": "기본",
+      "sha256": "d091fceaa6c2330687f4a6232e8410fec63b3f90b1d54fcb66c1a7a268daebfd"
+    },
+    "spine": {
+      "path": "artwork/spines/113.jpg",
+      "width": 63,
+      "height": 727,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "113",
+      "source_item_id": "8954622755",
+      "edition": "기본",
+      "sha256": "4b930d84ecc251a80158b5acc8a0c468a3a6c5c2d3dd3d9c76fc921f51ca29d2"
+    }
+  },
+  "114": {
+    "front": {
+      "path": "artwork/covers/114.jpg",
+      "width": 500,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "114",
+      "source_item_id": "8954623832",
+      "edition": "기본",
+      "sha256": "300acb3f9fb21368220c68698ff1cb8417ed705d376343b8a88fece3d790b4a4"
+    },
+    "spine": {
+      "path": "artwork/spines/114.jpg",
+      "width": 71,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "114",
+      "source_item_id": "8954623832",
+      "edition": "기본",
+      "sha256": "3396bf812192850604eebe6b21010dfc3f2b99cfbf83613d174c0065cc49c47b"
+    }
+  },
+  "115": {
+    "front": {
+      "path": "artwork/covers/115.jpg",
+      "width": 500,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "115",
+      "source_item_id": "8954624103",
+      "edition": "기본",
+      "sha256": "963b578dba63d4cb6ec6a44149ef0c8edd5477a42603034f84fada8b98d112d9"
+    },
+    "spine": {
+      "path": "artwork/spines/115.jpg",
+      "width": 92,
+      "height": 725,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "115",
+      "source_item_id": "8954624103",
+      "edition": "기본",
+      "sha256": "a3c208db40cb7ebcb5a39e6dd4b56c4d795b17548276772d979af760bec6610f"
+    }
+  },
+  "116": {
+    "front": {
+      "path": "artwork/covers/116.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "116",
+      "source_item_id": "8954624391",
+      "edition": "기본",
+      "sha256": "617029442c08d751e09cb367472f7b070465f0590175cf79b545cf2f5d0d349d"
+    },
+    "spine": {
+      "path": "artwork/spines/116.jpg",
+      "width": 67,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "116",
+      "source_item_id": "8954624391",
+      "edition": "기본",
+      "sha256": "9868875628ca1f377420556832bd394bab60ea73ea2c12aec5d5f5ea605caa1f"
+    }
+  },
+  "117": {
+    "front": {
+      "path": "artwork/covers/117.jpg",
+      "width": 500,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "117",
+      "source_item_id": "8954624197",
+      "edition": "기본",
+      "sha256": "7c8f91e5ac2495b3ee91f0289d62fc5c07b0ce2fdb874beebec5256e99921f61"
+    },
+    "spine": {
+      "path": "artwork/spines/117.jpg",
+      "width": 53,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "117",
+      "source_item_id": "8954624197",
+      "edition": "기본",
+      "sha256": "eec2273eafe23dd074b036eea44a121eb8647a10535e761972bf770d2205417b"
+    }
+  },
+  "118": {
+    "front": {
+      "path": "artwork/covers/118.jpg",
+      "width": 500,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "118",
+      "source_item_id": "8954624219",
+      "edition": "기본",
+      "sha256": "5cddb8b1ce87267175abe8ed844159984b0779863963b3273d9d5fe7a1633d76"
+    },
+    "spine": {
+      "path": "artwork/spines/118.jpg",
+      "width": 47,
+      "height": 742,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "118",
+      "source_item_id": "8954624219",
+      "edition": "기본",
+      "sha256": "e1ecaa803d4061e9299a089ecdf7517334c90e38b0ce5affb937136a914caf2e"
+    }
+  },
+  "119": {
+    "front": {
+      "path": "artwork/covers/119.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "119",
+      "source_item_id": "8954624863",
+      "edition": "기본",
+      "sha256": "3e4a86b305eecc4577c69e5b28418d9504edc4b43d87d516d99922253dc80819"
+    },
+    "spine": {
+      "path": "artwork/spines/119.jpg",
+      "width": 57,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "119",
+      "source_item_id": "8954624863",
+      "edition": "기본",
+      "sha256": "5b5405b7d91833f9641c0f7f4a26b0ee0f761d91beacc98c685c67ba72e84534"
+    }
+  },
+  "120": {
+    "front": {
+      "path": "artwork/covers/120.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "120",
+      "source_item_id": "8954625169",
+      "edition": "기본",
+      "sha256": "430cdd83102eb48b15472c84dcb9f516ea4f8f6910160393b5b2d545635464f4"
+    }
+  },
+  "121": {
+    "front": {
+      "path": "artwork/covers/121.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "121",
+      "source_item_id": "8954625339",
+      "edition": "기본",
+      "sha256": "b73887e561d9128b3ff835c1bbdd27ab575de7f5f79e0c6c62e192b6de42a394"
+    },
+    "spine": {
+      "path": "artwork/spines/121.jpg",
+      "width": 64,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "121",
+      "source_item_id": "8954625339",
+      "edition": "기본",
+      "sha256": "0dcdfc8e91ec074c0765d78cabe4342ef9925bf9dd03229a390a1c85a45d4ebe"
+    }
+  },
+  "122": {
+    "front": {
+      "path": "artwork/covers/122.jpg",
+      "width": 500,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "122",
+      "source_item_id": "8954625347",
+      "edition": "기본",
+      "sha256": "ad07af7028ac752abe4b2edc4122b1a174031287b64734f7b708cd69adf7e189"
+    },
+    "spine": {
+      "path": "artwork/spines/122.jpg",
+      "width": 62,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "122",
+      "source_item_id": "8954625347",
+      "edition": "기본",
+      "sha256": "3f7af6cdec08c3835fd2dc79dde521331f0697ec1e6338ae7cd68d8d2da17aff"
+    }
+  },
+  "123": {
+    "front": {
+      "path": "artwork/covers/123.jpg",
+      "width": 500,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "123",
+      "source_item_id": "8954626122",
+      "edition": "기본",
+      "sha256": "57eefe09411a36690c541464476175f0c15ca03bcad0b2cceddcf62180b12f46"
+    },
+    "spine": {
+      "path": "artwork/spines/123.jpg",
+      "width": 41,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "123",
+      "source_item_id": "8954626122",
+      "edition": "기본",
+      "sha256": "c85f0b8ba722763a31531340fa218ffc1972b3672411140ea31b8d8eda90d49d"
+    }
+  },
+  "124": {
+    "front": {
+      "path": "artwork/covers/124.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "124",
+      "source_item_id": "8954626289",
+      "edition": "기본",
+      "sha256": "ed2cf70ff0eec9abfc843bd92f723a66b4bdafb67223dd77c7821fefb488a17c"
+    },
+    "spine": {
+      "path": "artwork/spines/124.jpg",
+      "width": 35,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "124",
+      "source_item_id": "8954626289",
+      "edition": "기본",
+      "sha256": "065c43bcb172e0b7e5a0c5bff642e0a5837e91e10c9d45ad6598c96d5c8371ca"
+    }
+  },
+  "125": {
+    "front": {
+      "path": "artwork/covers/125.jpg",
+      "width": 500,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "125",
+      "source_item_id": "8954626424",
+      "edition": "기본",
+      "sha256": "16b22892cd1deb72f628aae0e568be9be929b32da9ab8d5a3a1ff62afafa1259"
+    },
+    "spine": {
+      "path": "artwork/spines/125.jpg",
+      "width": 68,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "125",
+      "source_item_id": "8954626424",
+      "edition": "기본",
+      "sha256": "385b6755141bbb3d8843069f473532b70e1297d5724e29f8e2686acbefc64e8c"
+    }
+  },
+  "126": {
+    "front": {
+      "path": "artwork/covers/126.jpg",
+      "width": 500,
+      "height": 772,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "126",
+      "source_item_id": "8954634222",
+      "edition": "기본",
+      "sha256": "e8b25710edc89f4d18591017de25752699cbc2ed8db3d60e5e43be5bd74e8a58"
+    },
+    "spine": {
+      "path": "artwork/spines/126.jpg",
+      "width": 103,
+      "height": 772,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "126",
+      "source_item_id": "8954634222",
+      "edition": "기본",
+      "sha256": "f4ebb4f86fd2fb62b8930396a533fcd537296baf359f4d00d403fd4f3f8bcf9c"
+    }
+  },
+  "127": {
+    "front": {
+      "path": "artwork/covers/127.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "127",
+      "source_item_id": "8954634141",
+      "edition": "기본",
+      "sha256": "0af0c9675a3b25d5df5c845f198934bf1cb230207d34e3b75343f9678140d230"
+    },
+    "spine": {
+      "path": "artwork/spines/127.jpg",
+      "width": 88,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "127-hc",
+      "source_item_id": "8954636675",
+      "edition": "양장",
+      "sha256": "364526f1ed0f862b2c55b242dba67be0b71ed74388bc26a083e0e3eca32274ab"
+    }
+  },
+  "128": {
+    "front": {
+      "path": "artwork/covers/128.jpg",
+      "width": 500,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "128",
+      "source_item_id": "895463530X",
+      "edition": "기본",
+      "sha256": "8446c22f46917bb030778508242c176c5f31840674bbdf3a284df1a89cf233f5"
+    },
+    "spine": {
+      "path": "artwork/spines/128.jpg",
+      "width": 83,
+      "height": 735,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "128-hc",
+      "source_item_id": "8954636047",
+      "edition": "양장",
+      "sha256": "4de31d1b78defec29069358ae0c5c4adac5b69f8553b29cb9d61d6b85fc4f063"
+    }
+  },
+  "129": {
+    "front": {
+      "path": "artwork/covers/129.jpg",
+      "width": 500,
+      "height": 719,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "129",
+      "source_item_id": "8954636748",
+      "edition": "기본",
+      "sha256": "b81f97900c587702c236d17fb1628df379b69bc8b3cf3437c313517496125448"
+    },
+    "spine": {
+      "path": "artwork/spines/129.jpg",
+      "width": 78,
+      "height": 719,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "129",
+      "source_item_id": "8954636748",
+      "edition": "기본",
+      "sha256": "6a85c300f0d49736bfdd21a1490c0441209b916a6dab26eb08098caa97436e47"
+    }
+  },
+  "130": {
+    "front": {
+      "path": "artwork/covers/130.jpg",
+      "width": 500,
+      "height": 730,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "130",
+      "source_item_id": "8954625762",
+      "edition": "기본",
+      "sha256": "b4545d9032f6f8e77c839302c9cf9095f602502e7820bd7feed13a2c9f413b02"
+    },
+    "spine": {
+      "path": "artwork/spines/130.jpg",
+      "width": 105,
+      "height": 730,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "130",
+      "source_item_id": "8954625762",
+      "edition": "기본",
+      "sha256": "bd15cb4238b812a6c0cd5385e9658dc39b4f5c947513f6c0c8d304983e50eed7"
+    }
+  },
+  "131": {
+    "front": {
+      "path": "artwork/covers/131.jpg",
+      "width": 500,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "131",
+      "source_item_id": "8954637833",
+      "edition": "기본",
+      "sha256": "d9b15d062123e0cfb9169ee712d543d44dbaae82a697ab21270733610ed1af39"
+    },
+    "spine": {
+      "path": "artwork/spines/131.jpg",
+      "width": 75,
+      "height": 728,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "131",
+      "source_item_id": "8954637833",
+      "edition": "기본",
+      "sha256": "edaf7fdc7bfb0eacf4a4ae1a20ae8dc66bd42f495a117655b32f75c35e402660"
+    }
+  },
+  "132": {
+    "front": {
+      "path": "artwork/covers/132.jpg",
+      "width": 500,
+      "height": 732,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "132",
+      "source_item_id": "8954637841",
+      "edition": "기본",
+      "sha256": "2a4a92f643993bbdb30be02b1f1d61020ee76dc06bab6d3e522347dac56159fe"
+    },
+    "spine": {
+      "path": "artwork/spines/132.jpg",
+      "width": 65,
+      "height": 732,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "132",
+      "source_item_id": "8954637841",
+      "edition": "기본",
+      "sha256": "2ccc6ed0049a0b06aae21e8c3620cc5edcbdf66583f0591a5e31e5b3d9405d69"
+    }
+  },
+  "133": {
+    "front": {
+      "path": "artwork/covers/133.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "133",
+      "source_item_id": "8954638899",
+      "edition": "기본",
+      "sha256": "800f2f22c8944faa3066e75dcb9f4fe9eb6cdd2da0afab689d5dde4f1bd03385"
+    },
+    "spine": {
+      "path": "artwork/spines/133.jpg",
+      "width": 62,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "133",
+      "source_item_id": "8954638899",
+      "edition": "기본",
+      "sha256": "b8940f791a239b634648fc769af1597e6a0f69faad6364568420f3a0bd314ede"
+    }
+  },
+  "134": {
+    "front": {
+      "path": "artwork/covers/134.jpg",
+      "width": 500,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "134",
+      "source_item_id": "8954639313",
+      "edition": "기본",
+      "sha256": "cddd211b290f767335f7f5c7ffb33d275d47ea0c234e95c31e0506e69a86e8b3"
+    },
+    "spine": {
+      "path": "artwork/spines/134.jpg",
+      "width": 38,
+      "height": 724,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "134",
+      "source_item_id": "8954639313",
+      "edition": "기본",
+      "sha256": "2eedf6304a45b5096890a098b08285bc092274a99530b460e3e7165bd8139b20"
+    }
+  },
+  "135": {
+    "front": {
+      "path": "artwork/covers/135.jpg",
+      "width": 500,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "135",
+      "source_item_id": "8954639402",
+      "edition": "기본",
+      "sha256": "a353167f20ec3949308cfaace89588bb7bef32ba010bb8ea4719c242f4b230ab"
+    },
+    "spine": {
+      "path": "artwork/spines/135.jpg",
+      "width": 74,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "135",
+      "source_item_id": "8954639402",
+      "edition": "기본",
+      "sha256": "e96a2dcb1fdcbae5e3b1377da47038e3174716db5aa527b2e0d8eea929f80a2b"
+    }
+  },
+  "136": {
+    "front": {
+      "path": "artwork/covers/136.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "136",
+      "source_item_id": "8954639437",
+      "edition": "기본",
+      "sha256": "72b9cdd829d98e617f9ff4c4c566c4d8d3a4b33c28052f01d4c50fe612b51902"
+    },
+    "spine": {
+      "path": "artwork/spines/136.jpg",
+      "width": 95,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "136",
+      "source_item_id": "8954639437",
+      "edition": "기본",
+      "sha256": "fef3beec1ba7ca8fbe24e2986dbd0f80bfcda059d0924ae0a9be6984e84488f0"
+    }
+  },
+  "137": {
+    "front": {
+      "path": "artwork/covers/137.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "137",
+      "source_item_id": "8954636632",
+      "edition": "기본",
+      "sha256": "25cf447d304d2b1d0a0250215938a6f807985ad92ce7b6aee48554c06d68c192"
+    },
+    "spine": {
+      "path": "artwork/spines/137.jpg",
+      "width": 30,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "137",
+      "source_item_id": "8954636632",
+      "edition": "기본",
+      "sha256": "c9e2a3100bd29b94bb4abd3e850c22263958d076b7cb0a647c27642f44cc0f28"
+    }
+  },
+  "138": {
+    "front": {
+      "path": "artwork/covers/138.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "138",
+      "source_item_id": "8954640184",
+      "edition": "기본",
+      "sha256": "f221502db29243360648ab6cb0652680d9ff0127069c03b18df96297f507b70e"
+    },
+    "spine": {
+      "path": "artwork/spines/138.jpg",
+      "width": 30,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "138",
+      "source_item_id": "8954640184",
+      "edition": "기본",
+      "sha256": "08e0914895926ec422578eeac286702a4fc4c7f84d6d1e93d6d4e835eda32105"
+    }
+  },
+  "139": {
+    "front": {
+      "path": "artwork/covers/139.jpg",
+      "width": 500,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "139",
+      "source_item_id": "8954640273",
+      "edition": "기본",
+      "sha256": "8e71ae009e1bd04e46774ac853b1bf115fbe2fe04d2e2bd4617e4d860f76b547"
+    },
+    "spine": {
+      "path": "artwork/spines/139.jpg",
+      "width": 64,
+      "height": 736,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "139",
+      "source_item_id": "8954640273",
+      "edition": "기본",
+      "sha256": "bba87a748a17b788cb7073e19d893d3a78142a893267115b7c3b878aa8efe40d"
+    }
+  },
+  "140": {
+    "front": {
+      "path": "artwork/covers/140.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "140",
+      "source_item_id": "8954640311",
+      "edition": "기본",
+      "sha256": "f11cdd411c191a91a0a113fb4543d71632a7dac600057edd80141de0ebade32e"
+    },
+    "spine": {
+      "path": "artwork/spines/140.jpg",
+      "width": 50,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "140",
+      "source_item_id": "8954640311",
+      "edition": "기본",
+      "sha256": "01a3e6531bea52f9ab519d80871253ccb041764bb450161a29f6dd698c14cf55"
+    }
+  },
+  "141": {
+    "front": {
+      "path": "artwork/covers/141.jpg",
+      "width": 500,
+      "height": 774,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "141",
+      "source_item_id": "8954641385",
+      "edition": "기본",
+      "sha256": "6f8646ec29e23230495fe399a0965d0d657441fc387aa1456429b4b433d826df"
+    },
+    "spine": {
+      "path": "artwork/spines/141.jpg",
+      "width": 33,
+      "height": 774,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "141",
+      "source_item_id": "8954641385",
+      "edition": "기본",
+      "sha256": "9fbfb754371c10ad60566a174e8843df19ade43b6a972dd644f5aabe433957ea"
+    }
+  },
+  "142": {
+    "front": {
+      "path": "artwork/covers/142.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "142",
+      "source_item_id": "8954641903",
+      "edition": "기본",
+      "sha256": "355536e7fa0fcde30b7783a4ad0431fc95fcf614a96cb2dc84a2fe07be22520e"
+    },
+    "spine": {
+      "path": "artwork/spines/142.jpg",
+      "width": 63,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "142",
+      "source_item_id": "8954641903",
+      "edition": "기본",
+      "sha256": "96c33f7da6279e4d57f61a5cf00f46e6b5d31abfb4b3d0f48d7bfb351db98e89"
+    }
+  },
+  "143": {
+    "front": {
+      "path": "artwork/covers/143.jpg",
+      "width": 500,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "143",
+      "source_item_id": "8954642489",
+      "edition": "기본",
+      "sha256": "ab90dcfedc70fef87465f6cb1c4c798e57cb85c24924b07ccd8c1c5ef5513047"
+    },
+    "spine": {
+      "path": "artwork/spines/143.jpg",
+      "width": 46,
+      "height": 734,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "143",
+      "source_item_id": "8954642489",
+      "edition": "기본",
+      "sha256": "8b3b0ac55f1cd9ad92bd5c759f81461b2c004d9b88aca7200be0a1778a1fe291"
+    }
+  },
+  "144": {
+    "front": {
+      "path": "artwork/covers/144.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "144",
+      "source_item_id": "8954642756",
+      "edition": "기본",
+      "sha256": "e7e1b9e70937be4d5854d97d0a852fe2795349c8a7bafe25e2862b9ebf753e99"
+    },
+    "spine": {
+      "path": "artwork/spines/144.jpg",
+      "width": 46,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "144",
+      "source_item_id": "8954642756",
+      "edition": "기본",
+      "sha256": "ef6691cdcb9a9b3f0e9f98a874eb7e1b41b145c967e84e34737890bdb449f5bd"
+    }
+  },
+  "145": {
+    "front": {
+      "path": "artwork/covers/145.jpg",
+      "width": 500,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "145",
+      "source_item_id": "8954642578",
+      "edition": "기본",
+      "sha256": "661a1bf66fa19d4557a7838fa2c182c89aafc12d1b2ebdf67d1721a87502f17f"
+    },
+    "spine": {
+      "path": "artwork/spines/145.jpg",
+      "width": 92,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "145",
+      "source_item_id": "8954642578",
+      "edition": "기본",
+      "sha256": "5ee3b26b2d3fc6b3b04251c436ba57e846e661c1688faec27f3aa79f2440aa23"
+    }
+  },
+  "146": {
+    "front": {
+      "path": "artwork/covers/146.jpg",
+      "width": 500,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "146",
+      "source_item_id": "8954642586",
+      "edition": "기본",
+      "sha256": "5d3667e1220fe01ac109ae41f3456b1d19a7e381327cd0641ed26464f9517f71"
+    },
+    "spine": {
+      "path": "artwork/spines/146.jpg",
+      "width": 87,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "146",
+      "source_item_id": "8954642586",
+      "edition": "기본",
+      "sha256": "afd04a26d3e903aea59ae39e5cae423cf4e625cf9121af233336eb67b1f1e9bc"
+    }
+  },
+  "147": {
+    "front": {
+      "path": "artwork/covers/147.jpg",
+      "width": 500,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "147",
+      "source_item_id": "8954646409",
+      "edition": "기본",
+      "sha256": "ebd5346f17f6c344345f0804faf8b1892a1fd260ee3df58d7ebab42687a576af"
+    },
+    "spine": {
+      "path": "artwork/spines/147.jpg",
+      "width": 93,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "147",
+      "source_item_id": "8954646409",
+      "edition": "기본",
+      "sha256": "61ae390ce2f7126fdef6b8eb767f40785652fdb77b4f655e898451a014815db9"
+    }
+  },
+  "148": {
+    "front": {
+      "path": "artwork/covers/148.jpg",
+      "width": 500,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "148",
+      "source_item_id": "8954648932",
+      "edition": "기본",
+      "sha256": "521480466022011cfe60e484f55bbbd6e99d7c8442efaa10678bcf505971a165"
+    },
+    "spine": {
+      "path": "artwork/spines/148.jpg",
+      "width": 92,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "148",
+      "source_item_id": "8954648932",
+      "edition": "기본",
+      "sha256": "ddd0b0ed52df1fdc01af5054ed5562fc95f19f69cefdcbafce511300874b7481"
+    }
+  },
+  "149": {
+    "front": {
+      "path": "artwork/covers/149.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "149",
+      "source_item_id": "8954643299",
+      "edition": "기본",
+      "sha256": "30191645e209f77f023842394cab10b1feaf8dfca619222aa648794604b7c5fe"
+    },
+    "spine": {
+      "path": "artwork/spines/149.jpg",
+      "width": 29,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "149",
+      "source_item_id": "8954643299",
+      "edition": "기본",
+      "sha256": "ffa43806e4721a7fa8bf2b84a1659d1af34898a7ed9c31bdd541e8ae27c426fc"
+    }
+  },
+  "150": {
+    "front": {
+      "path": "artwork/covers/150.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "150",
+      "source_item_id": "8954643256",
+      "edition": "기본",
+      "sha256": "ec13e2571cfce4c0393e1f42e72bc9edce6c24704f55d77a6b94bb9a8de833ea"
+    },
+    "spine": {
+      "path": "artwork/spines/150.jpg",
+      "width": 41,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "150",
+      "source_item_id": "8954643256",
+      "edition": "기본",
+      "sha256": "38710f8c2cc19017979495654e7274407be11d2614176a1b27eaae0ddef7f68d"
+    }
+  },
+  "151": {
+    "front": {
+      "path": "artwork/covers/151.jpg",
+      "width": 500,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "151",
+      "source_item_id": "8954644783",
+      "edition": "기본",
+      "sha256": "8243fa1ad64cc6ce8869d73c330b5506047a866cdf2129842cc1b787ebe7b6a9"
+    },
+    "spine": {
+      "path": "artwork/spines/151.jpg",
+      "width": 40,
+      "height": 733,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "151",
+      "source_item_id": "8954644783",
+      "edition": "기본",
+      "sha256": "b194160e48e3816e53fdfd74e321f3cb7b6265375c1b15f467457bf20f92dd99"
+    }
+  },
+  "152": {
+    "front": {
+      "path": "artwork/covers/152.jpg",
+      "width": 500,
+      "height": 720,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "152",
+      "source_item_id": "895464547X",
+      "edition": "기본",
+      "sha256": "260e1fb1e53249edcacc6b2258ba74dd817dfd715ba8f51aea043135ebbd98a6"
+    },
+    "spine": {
+      "path": "artwork/spines/152.jpg",
+      "width": 67,
+      "height": 720,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "152",
+      "source_item_id": "895464547X",
+      "edition": "기본",
+      "sha256": "e68dc9caca70fa0800e517e4a906bac120585d39ac5dcfcb426b10fb9f878ff5"
+    }
+  },
+  "153": {
+    "front": {
+      "path": "artwork/covers/153.jpg",
+      "width": 500,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "153",
+      "source_item_id": "8954646158",
+      "edition": "기본",
+      "sha256": "db710b5cecf0844f221e54a8b7d085486ccb0eddfca44a151c2156105956a105"
+    },
+    "spine": {
+      "path": "artwork/spines/153.jpg",
+      "width": 64,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "153",
+      "source_item_id": "8954646158",
+      "edition": "기본",
+      "sha256": "e0b0d758027d68d391ba9d312895278954bd0a0b2983e0b679cfe069953c19f0"
+    }
+  },
+  "154": {
+    "front": {
+      "path": "artwork/covers/154.jpg",
+      "width": 500,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "154",
+      "source_item_id": "8954648320",
+      "edition": "기본",
+      "sha256": "e1b062ff06a848e44aa51e53d8d3413bb3c831120e0d2e13c2fa2b059f8f20b0"
+    },
+    "spine": {
+      "path": "artwork/spines/154.jpg",
+      "width": 83,
+      "height": 747,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "154",
+      "source_item_id": "8954648320",
+      "edition": "기본",
+      "sha256": "ed8b8385a263e822f978b434b426c7dce8b538ab99e084fedd986efd60ee0450"
+    }
+  },
+  "155": {
+    "front": {
+      "path": "artwork/covers/155.jpg",
+      "width": 500,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "155",
+      "source_item_id": "8954648967",
+      "edition": "기본",
+      "sha256": "4ffc2b676bc3b64c2dcbd995bba429443e38de040e6561b626a11e89d3edb280"
+    },
+    "spine": {
+      "path": "artwork/spines/155.jpg",
+      "width": 90,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "155",
+      "source_item_id": "8954648967",
+      "edition": "기본",
+      "sha256": "1a65e90b8107f0d3b017f0fe52174c802a0d40cc23ad392c58ab8adbd9e4b613"
+    }
+  },
+  "156": {
+    "front": {
+      "path": "artwork/covers/156.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "156",
+      "source_item_id": "8954649440",
+      "edition": "기본",
+      "sha256": "5e15f6f36ee565cc59f33e6d1ed30b8849449065b059df4d66538363ae55d09c"
+    },
+    "spine": {
+      "path": "artwork/spines/156.jpg",
+      "width": 75,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "156",
+      "source_item_id": "8954649440",
+      "edition": "기본",
+      "sha256": "d4a0daa05c3b1ce54329173fdc867c12b95739e812923f7cde92f89b80e9d953"
+    }
+  },
+  "157": {
+    "front": {
+      "path": "artwork/covers/157.jpg",
+      "width": 500,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "157",
+      "source_item_id": "895465097X",
+      "edition": "기본",
+      "sha256": "d1ac400342a60e58ebee808b40425d3797b562193b68b501694a03cd777db6fb"
+    },
+    "spine": {
+      "path": "artwork/spines/157.jpg",
+      "width": 91,
+      "height": 738,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "157",
+      "source_item_id": "895465097X",
+      "edition": "기본",
+      "sha256": "b4a2ad3516304a27f746a5e97cbc676e9445a798469887ccb9248f64bbb50108"
+    }
+  },
+  "158": {
+    "front": {
+      "path": "artwork/covers/158.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "158",
+      "source_item_id": "8954650988",
+      "edition": "기본",
+      "sha256": "4027c11781e2af1e21d7057bcd54de20a4448b28147d72a6becc6fcd1f315efc"
+    },
+    "spine": {
+      "path": "artwork/spines/158.jpg",
+      "width": 70,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "158",
+      "source_item_id": "8954650988",
+      "edition": "기본",
+      "sha256": "7bd12995e9f6cf58c60ba509acbdc0aad552167d154c364eb9cc63a97f14ba38"
+    }
+  },
+  "159": {
+    "front": {
+      "path": "artwork/covers/159.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "159",
+      "source_item_id": "8954650996",
+      "edition": "기본",
+      "sha256": "2ed911753a30de02ee1dae0b4cb2f47eb5af842e2bced9a7cab99a7d5965f28f"
+    },
+    "spine": {
+      "path": "artwork/spines/159.jpg",
+      "width": 89,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "159",
+      "source_item_id": "8954650996",
+      "edition": "기본",
+      "sha256": "6c3b7de760b1cf53a7fe42a5bd4c5449478b5628857f132c6f1bd0a8b3c3482e"
+    }
+  },
+  "160": {
+    "front": {
+      "path": "artwork/covers/160.jpg",
+      "width": 500,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "160",
+      "source_item_id": "8954650155",
+      "edition": "기본",
+      "sha256": "e5770a0717524b822998449a36780a698ce3902be6c140ef58395cb76f066fb4"
+    }
+  },
+  "161": {
+    "front": {
+      "path": "artwork/covers/161.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "161",
+      "source_item_id": "8954650619",
+      "edition": "기본",
+      "sha256": "9216633a674c485ac8ab3eee090fce7ef515a900875b852ff7b784c6d645b706"
+    },
+    "spine": {
+      "path": "artwork/spines/161.jpg",
+      "width": 95,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "161",
+      "source_item_id": "8954650619",
+      "edition": "기본",
+      "sha256": "6bd90fdb0dfee6ee5512cf0439b909b21f9e0abd3ec2e037310c76a01f791ab6"
+    }
+  },
+  "162": {
+    "front": {
+      "path": "artwork/covers/162.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "162",
+      "source_item_id": "8954650716",
+      "edition": "기본",
+      "sha256": "b84404f5e50306e5a69c5c431f0286d1002f6ed5d7d835a8032655ed53fe8c59"
+    },
+    "spine": {
+      "path": "artwork/spines/162.jpg",
+      "width": 40,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "162",
+      "source_item_id": "8954650716",
+      "edition": "기본",
+      "sha256": "ee8dc61dc7506c175c6c75ace27ee0b33fd4d8ab1d8515b19a4a9552c0df8194"
+    }
+  },
+  "163": {
+    "front": {
+      "path": "artwork/covers/163.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "163",
+      "source_item_id": "8954650821",
+      "edition": "기본",
+      "sha256": "aa3c2f2b22cfec27b925d83276b96eb40b407ed57f88b7123e4dda85fa003a10"
+    },
+    "spine": {
+      "path": "artwork/spines/163.jpg",
+      "width": 107,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "163",
+      "source_item_id": "8954650821",
+      "edition": "기본",
+      "sha256": "eaac9eef316d7930fe07a9c736cace56c8f8c2636588d4bdcb1594a855f52a61"
+    }
+  },
+  "164": {
+    "front": {
+      "path": "artwork/covers/164.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "164",
+      "source_item_id": "8954651240",
+      "edition": "기본",
+      "sha256": "65b80c2aa31fb86fdc50cbf22d7c48b4213c4aef3957ae5f49cac5d96726ff59"
+    },
+    "spine": {
+      "path": "artwork/spines/164.jpg",
+      "width": 42,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "164",
+      "source_item_id": "8954651240",
+      "edition": "기본",
+      "sha256": "d9d37fbd1fabd7fabe3e8ae831322d961430edbdf3d2e425268b437a96d78f93"
+    }
+  },
+  "165": {
+    "front": {
+      "path": "artwork/covers/165.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "165",
+      "source_item_id": "8954651380",
+      "edition": "기본",
+      "sha256": "41fbadedb17c84fa0a9664bdde1ec7aea5eae5205da14306f7b336bf388dcb56"
+    },
+    "spine": {
+      "path": "artwork/spines/165.jpg",
+      "width": 82,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "165",
+      "source_item_id": "8954651380",
+      "edition": "기본",
+      "sha256": "ec19ce49d38378b76f0507afa56648e77a835030a837027a50f5db5055089ca0"
+    }
+  },
+  "166": {
+    "front": {
+      "path": "artwork/covers/166.jpg",
+      "width": 500,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "166",
+      "source_item_id": "8954651860",
+      "edition": "기본",
+      "sha256": "0bc8146796f2499ae3f330b59e8901a5452d7ba64d9e555f36f47c40caeb153c"
+    },
+    "spine": {
+      "path": "artwork/spines/166.jpg",
+      "width": 27,
+      "height": 739,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "166",
+      "source_item_id": "8954651860",
+      "edition": "기본",
+      "sha256": "82f237bd7bbcd98972679544c2120fcb21e6de2fb837732f73192cf5e3627277"
+    }
+  },
+  "167": {
+    "front": {
+      "path": "artwork/covers/167.jpg",
+      "width": 500,
+      "height": 732,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "167",
+      "source_item_id": "8954653081",
+      "edition": "기본",
+      "sha256": "4b0bff17ac8d21a97a149122f238eb6edbeecc37b731c39d04eee228ec015ca9"
+    },
+    "spine": {
+      "path": "artwork/spines/167.jpg",
+      "width": 45,
+      "height": 732,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "167",
+      "source_item_id": "8954653081",
+      "edition": "기본",
+      "sha256": "48219448be236daffbefa64c168b26c6fdb371d3eb6ba327912597e913cb0bca"
+    }
+  },
+  "168": {
+    "front": {
+      "path": "artwork/covers/168.jpg",
+      "width": 500,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "168",
+      "source_item_id": "8954653022",
+      "edition": "기본",
+      "sha256": "0f36b15360a7ce79a5b9e8ca565a40ce28839b4f6c1d6582a3ab945235947dd6"
+    },
+    "spine": {
+      "path": "artwork/spines/168.jpg",
+      "width": 75,
+      "height": 744,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "168",
+      "source_item_id": "8954653022",
+      "edition": "기본",
+      "sha256": "88813f9b9af36cba6123bce70a589cedb8174a35de127d6406301f147b3b5908"
+    }
+  },
+  "169": {
+    "front": {
+      "path": "artwork/covers/169.jpg",
+      "width": 500,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "169",
+      "source_item_id": "8954653286",
+      "edition": "기본",
+      "sha256": "c4340d1e3431023fcadcd49d8496514ddef71176b9ec58482d3ba37c73d56d68"
+    },
+    "spine": {
+      "path": "artwork/spines/169.jpg",
+      "width": 83,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "169",
+      "source_item_id": "8954653286",
+      "edition": "기본",
+      "sha256": "50511378a28cdcfae81f68bcc8c592b9fa78ab4e55c6d25f59009722203f3843"
+    }
+  },
+  "170": {
+    "front": {
+      "path": "artwork/covers/170.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "170",
+      "source_item_id": "8954653294",
+      "edition": "기본",
+      "sha256": "bc085294b79774671b509c59d0d75929dd48de49a7864324a79b004cfb91ef14"
+    }
+  },
+  "171": {
+    "front": {
+      "path": "artwork/covers/171.jpg",
+      "width": 410,
+      "height": 616,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "171",
+      "source_item_id": "895465424X",
+      "edition": "기본",
+      "sha256": "0867953fcd2fdd518432a371615496a6a5ede59efa6632393a03a427ab6e22bf"
+    }
+  },
+  "172": {
+    "front": {
+      "path": "artwork/covers/172.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "172",
+      "source_item_id": "8954654258",
+      "edition": "기본",
+      "sha256": "7aa5e4dd32563d213eba7f670a5a06520172930d5a42ff81091d74ce3aceec75"
+    },
+    "spine": {
+      "path": "artwork/spines/172.jpg",
+      "width": 67,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "172",
+      "source_item_id": "8954654258",
+      "edition": "기본",
+      "sha256": "91e05b0d944cd802973ab3e6a1cd1903f124f6a044b613ba4b4f8bee84cd6ff3"
+    }
+  },
+  "173": {
+    "front": {
+      "path": "artwork/covers/173.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "173",
+      "source_item_id": "895465441X",
+      "edition": "기본",
+      "sha256": "a7da9fc6229146c22e7002082de283fe08dc23ae2a228c4d4d28d5bc220aca02"
+    }
+  },
+  "174": {
+    "front": {
+      "path": "artwork/covers/174.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "174",
+      "source_item_id": "8954655033",
+      "edition": "기본",
+      "sha256": "73db79fb8681b707a0e6671dad352222df00ee0e6253ff8304276784c4fd5939"
+    },
+    "spine": {
+      "path": "artwork/spines/174.jpg",
+      "width": 35,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "174",
+      "source_item_id": "8954655033",
+      "edition": "기본",
+      "sha256": "73fd5ba5b0d59d347906a9d24cde23876880ce8fef2c70eca23b9ebf1b96b3a4"
+    }
+  },
+  "175": {
+    "front": {
+      "path": "artwork/covers/175.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "175",
+      "source_item_id": "8954655092",
+      "edition": "기본",
+      "sha256": "42ab8798486a1af44d9afe64b271123a465eedf85679b75120d57ffeeda16f7a"
+    },
+    "spine": {
+      "path": "artwork/spines/175.jpg",
+      "width": 32,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "175",
+      "source_item_id": "8954655092",
+      "edition": "기본",
+      "sha256": "59acb41afab8b6a1f756f7b7454245e9df227ac2b8166bf54b449ce90a56ada2"
+    }
+  },
+  "176": {
+    "front": {
+      "path": "artwork/covers/176.jpg",
+      "width": 500,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "176",
+      "source_item_id": "8954655084",
+      "edition": "기본",
+      "sha256": "9eccad108df0261d13901ff4a6d7019dd53c40e9bbbbc4fc92ed9d354c9c10d3"
+    },
+    "spine": {
+      "path": "artwork/spines/176.jpg",
+      "width": 55,
+      "height": 741,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "176",
+      "source_item_id": "8954655084",
+      "edition": "기본",
+      "sha256": "c13d58cb4e2aeeb2f341378b213c263bfe8378c85578cfbf38a3f033e0ba7dab"
+    }
+  },
+  "177": {
+    "front": {
+      "path": "artwork/covers/177.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "177",
+      "source_item_id": "8954655203",
+      "edition": "기본",
+      "sha256": "cd465d136117514c7c7cc2811ebc083d8038865cf73ddb8b4c23d226a8e92d4e"
+    },
+    "spine": {
+      "path": "artwork/spines/177.jpg",
+      "width": 70,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "177",
+      "source_item_id": "8954655203",
+      "edition": "기본",
+      "sha256": "05ece11b052183d9dbbc096f66854a8e989cca59523af30949635c87f2fa9a33"
+    }
+  },
+  "178": {
+    "front": {
+      "path": "artwork/covers/178.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "178",
+      "source_item_id": "8954656668",
+      "edition": "기본",
+      "sha256": "2372227a1814f82ff2b49d33512717db2ad31d0dcf94ef0954b4f1fbadde5711"
+    },
+    "spine": {
+      "path": "artwork/spines/178.jpg",
+      "width": 89,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "178",
+      "source_item_id": "8954656668",
+      "edition": "기본",
+      "sha256": "18fdca304c596e29ffe22312d175567e3803c17932d77e324900561e048493e8"
+    }
+  },
+  "179": {
+    "front": {
+      "path": "artwork/covers/179.jpg",
+      "width": 500,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "179",
+      "source_item_id": "895465651X",
+      "edition": "기본",
+      "sha256": "5c0cff8116f33961f82cfbf04b84c2662771806681ea9398202bb79fba0d7521"
+    },
+    "spine": {
+      "path": "artwork/spines/179.jpg",
+      "width": 79,
+      "height": 754,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "179",
+      "source_item_id": "895465651X",
+      "edition": "기본",
+      "sha256": "017797a37c4509e0a907ab72e39b0d9ae76233999b9356f8ff96eac7ce0ae930"
+    }
+  },
+  "180": {
+    "front": {
+      "path": "artwork/covers/180.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "180",
+      "source_item_id": "8954655858",
+      "edition": "기본",
+      "sha256": "7f4602a2d3d16b9d1635e6d1f4f92b75b021165432a2467de140e372d85fad0f"
+    },
+    "spine": {
+      "path": "artwork/spines/180.jpg",
+      "width": 32,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "180",
+      "source_item_id": "8954655858",
+      "edition": "기본",
+      "sha256": "d6ebb31735125f29f00ab900b1179f5af708771601e57bc2462847350b03e3f2"
+    }
+  },
+  "181": {
+    "front": {
+      "path": "artwork/covers/181.jpg",
+      "width": 500,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "181",
+      "source_item_id": "8954656617",
+      "edition": "기본",
+      "sha256": "1a8e6fa9cfedbd5956ef9319b348ffa9ae274730690bd63b375d066a4218eb6c"
+    },
+    "spine": {
+      "path": "artwork/spines/181.jpg",
+      "width": 45,
+      "height": 757,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "181",
+      "source_item_id": "8954656617",
+      "edition": "기본",
+      "sha256": "cc04007aba1d92be0914cb75377464c92805b21388b1e306d3871d39c407b949"
+    }
+  },
+  "182": {
+    "front": {
+      "path": "artwork/covers/182.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "182",
+      "source_item_id": "8954656994",
+      "edition": "기본",
+      "sha256": "81a858cb05b49d271c54a01d35a3f4d03b672a52f74b9c6fbe300be3d7ecb507"
+    },
+    "spine": {
+      "path": "artwork/spines/182.jpg",
+      "width": 102,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "182",
+      "source_item_id": "8954656994",
+      "edition": "기본",
+      "sha256": "7437671f45a1a8b7a496ebe9aa1a89d74f9a75cef8cd0189d388feb6a10d2cf5"
+    }
+  },
+  "183": {
+    "front": {
+      "path": "artwork/covers/183.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "183",
+      "source_item_id": "8954657230",
+      "edition": "기본",
+      "sha256": "c9d4489335efbd0e9968f1d6e7fb4b5808e461d9cfd3fcb5e3ec65e4126a732a"
+    },
+    "spine": {
+      "path": "artwork/spines/183.jpg",
+      "width": 76,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "183",
+      "source_item_id": "8954657230",
+      "edition": "기본",
+      "sha256": "0cee5e95831a2cc6d6b624e4b6a14ca32e3e5191c8a1d75cad392be123893f06"
+    }
+  },
+  "184": {
+    "front": {
+      "path": "artwork/covers/184.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "184",
+      "source_item_id": "8954657249",
+      "edition": "기본",
+      "sha256": "9fb64b70e7d5a623187dd4c3dfb5883a9186cdaae05798374873a06698d84966"
+    }
+  },
+  "185": {
+    "front": {
+      "path": "artwork/covers/185.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "185",
+      "source_item_id": "895465794X",
+      "edition": "기본",
+      "sha256": "82055ca3553840053c170bea40a40272e7a4f0abce5ad4f700af9ae36b8d2175"
+    },
+    "spine": {
+      "path": "artwork/spines/185.jpg",
+      "width": 82,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "185",
+      "source_item_id": "895465794X",
+      "edition": "기본",
+      "sha256": "f0a42a1039eceeeee810e0e51528d2ae0ce89652719016124f4452d311538d06"
+    }
+  },
+  "186": {
+    "front": {
+      "path": "artwork/covers/186.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "186",
+      "source_item_id": "8954660258",
+      "edition": "기본",
+      "sha256": "474f41b7b4aec35ec2f624c22ebe8dd6ad5241f8a5657bbdd1cf8a3324d294ac"
+    },
+    "spine": {
+      "path": "artwork/spines/186.jpg",
+      "width": 59,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "186",
+      "source_item_id": "8954660258",
+      "edition": "기본",
+      "sha256": "957d5762f9a6cada8a99ca88f5eb15a3aec667ce4f6bca771ea45867ada9fcb9"
+    }
+  },
+  "187": {
+    "front": {
+      "path": "artwork/covers/187.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "187",
+      "source_item_id": "895467089X",
+      "edition": "기본",
+      "sha256": "397d06e0d7b42a9e836da89ac00f31ab4b525a55b7a0b6f87bc30f4c02017c96"
+    },
+    "spine": {
+      "path": "artwork/spines/187.jpg",
+      "width": 57,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "187",
+      "source_item_id": "895467089X",
+      "edition": "기본",
+      "sha256": "7deab870498537bab514cccb1e2f7ca5a64a7400131bfe7e23a2a30ea2812451"
+    }
+  },
+  "188": {
+    "front": {
+      "path": "artwork/covers/188.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "188",
+      "source_item_id": "8954671772",
+      "edition": "기본",
+      "sha256": "eb825f9bbb1be82ddf008f67faf911417b3724b366ded7648030ebddaf855097"
+    },
+    "spine": {
+      "path": "artwork/spines/188.jpg",
+      "width": 66,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "188",
+      "source_item_id": "8954671772",
+      "edition": "기본",
+      "sha256": "39a935bff494e3848f9c0e63bcb9935d43febc541c3d62b3686ae278f5f02417"
+    }
+  },
+  "189": {
+    "front": {
+      "path": "artwork/covers/189.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "189",
+      "source_item_id": "8954671780",
+      "edition": "기본",
+      "sha256": "03e3aadeda1d589201899e16664ce5842a91bd55b1f8aafc90d8fe49459caebc"
+    }
+  },
+  "190": {
+    "front": {
+      "path": "artwork/covers/190.jpg",
+      "width": 500,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "190",
+      "source_item_id": "8954674011",
+      "edition": "기본",
+      "sha256": "72c216d9d8447a9494e6a3602fad8c35afb55c10b63ebdf6cb7addb7d46813b1"
+    },
+    "spine": {
+      "path": "artwork/spines/190.jpg",
+      "width": 60,
+      "height": 745,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "190",
+      "source_item_id": "8954674011",
+      "edition": "기본",
+      "sha256": "860ad51db6686380cefaa0f259b41c9bb06ba175505237eeb8c6200692bb038a"
+    }
+  },
+  "191": {
+    "front": {
+      "path": "artwork/covers/191.jpg",
+      "width": 500,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "191",
+      "source_item_id": "8954674976",
+      "edition": "기본",
+      "sha256": "0718c4ad8f2ae5d57e0889f6a641fd6807b5361b80cdede3b7da9d0adfc8d013"
+    },
+    "spine": {
+      "path": "artwork/spines/191.jpg",
+      "width": 57,
+      "height": 753,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "191",
+      "source_item_id": "8954674976",
+      "edition": "기본",
+      "sha256": "3ace2df9bf665c104fcb8224c322d7fb05be7addeea3f201ecd562be87bcc0eb"
+    }
+  },
+  "192": {
+    "front": {
+      "path": "artwork/covers/192.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "192",
+      "source_item_id": "8954675646",
+      "edition": "기본",
+      "sha256": "2e677f41a00b9745308a5b8bbb5c5230ffd19d57ea74ac34e2625744e3340c7b"
+    },
+    "spine": {
+      "path": "artwork/spines/192.jpg",
+      "width": 64,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "192",
+      "source_item_id": "8954675646",
+      "edition": "기본",
+      "sha256": "0b9830c0ed59553c634843ea7d9a41d1d1dd0373bcd87dcc102dd1bd0c339b11"
+    }
+  },
+  "193": {
+    "front": {
+      "path": "artwork/covers/193.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "193",
+      "source_item_id": "8954677517",
+      "edition": "기본",
+      "sha256": "cb21453777cfe87f481c68d670f65336d949f34771211402fba90a2c43ceeb5b"
+    },
+    "spine": {
+      "path": "artwork/spines/193.jpg",
+      "width": 50,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "193",
+      "source_item_id": "8954677517",
+      "edition": "기본",
+      "sha256": "889fb0b76f30b2bbdde3445a17e780b3d3ffd569a663759920796b07a5d36a60"
+    }
+  },
+  "194": {
+    "front": {
+      "path": "artwork/covers/194.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "194",
+      "source_item_id": "8954677223",
+      "edition": "기본",
+      "sha256": "bb234175d503c1403df3c222bddef65630cf988efc46b050c4a04ad0a56fb94e"
+    },
+    "spine": {
+      "path": "artwork/spines/194.jpg",
+      "width": 35,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "194",
+      "source_item_id": "8954677223",
+      "edition": "기본",
+      "sha256": "c32ff5c9befb2a70130caab47b5464d2b6d8cb8df20348b5848a8e84bc0bdb52"
+    }
+  },
+  "195": {
+    "front": {
+      "path": "artwork/covers/195.jpg",
+      "width": 500,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "195",
+      "source_item_id": "8954679749",
+      "edition": "기본",
+      "sha256": "06fc8503295185b8a12ec573b9d8ccc6a8377ac441a1e253b634b712cd529485"
+    },
+    "spine": {
+      "path": "artwork/spines/195.jpg",
+      "width": 58,
+      "height": 746,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "195",
+      "source_item_id": "8954679749",
+      "edition": "기본",
+      "sha256": "38628fede669450f12d340a7a3cac0f9956cb993c975dbb28fd8bf5787a7d7bd"
+    }
+  },
+  "196": {
+    "front": {
+      "path": "artwork/covers/196.jpg",
+      "width": 500,
+      "height": 763,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "196",
+      "source_item_id": "8954675972",
+      "edition": "기본",
+      "sha256": "21ac52215549b12887bf2311930b8807c247928c658da41acac01aaa9ee67fce"
+    },
+    "spine": {
+      "path": "artwork/spines/196.jpg",
+      "width": 51,
+      "height": 763,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "196",
+      "source_item_id": "8954675972",
+      "edition": "기본",
+      "sha256": "658656e390cd54109f5d62acb53ad1b9712bcb8b7fcfc41aaac3199cf225a949"
+    }
+  },
+  "197": {
+    "front": {
+      "path": "artwork/covers/197.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "197",
+      "source_item_id": "8954681670",
+      "edition": "기본",
+      "sha256": "4d8e347a295017899804ce99d13fb46268e123cf23293b9fefc60e66049aaa77"
+    },
+    "spine": {
+      "path": "artwork/spines/197.jpg",
+      "width": 74,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "197",
+      "source_item_id": "8954681670",
+      "edition": "기본",
+      "sha256": "228998d9651187ccb102298e7839e5be17e2256ba968a815b033f59523ef9ebb"
+    }
+  },
+  "198": {
+    "front": {
+      "path": "artwork/covers/198.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "198",
+      "source_item_id": "8954681689",
+      "edition": "기본",
+      "sha256": "ef7e17055837bab12c7217fbed9962273a268eb6090fa4f48670efab7ff01081"
+    },
+    "spine": {
+      "path": "artwork/spines/198.jpg",
+      "width": 68,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "198",
+      "source_item_id": "8954681689",
+      "edition": "기본",
+      "sha256": "791ea6f217f1d1f57ad7bfc2dd7d0a5a963a70b5de1175943fd8c58f1f4365c8"
+    }
+  },
+  "199": {
+    "front": {
+      "path": "artwork/covers/199.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "199",
+      "source_item_id": "8954681654",
+      "edition": "기본",
+      "sha256": "fbaf769e3d80499f514643fcb4978989e3b2794a4c15795db16f606d76860b16"
+    },
+    "spine": {
+      "path": "artwork/spines/199.jpg",
+      "width": 36,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "199",
+      "source_item_id": "8954681654",
+      "edition": "기본",
+      "sha256": "1d52496d5ecd0e57bd7f683e8b7e64274380c2bd1003b952c4b138885dd3ec11"
+    }
+  },
+  "200": {
+    "front": {
+      "path": "artwork/covers/200.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "200",
+      "source_item_id": "8954681700",
+      "edition": "기본",
+      "sha256": "6c83446a037763f4c4c6f62523d511158c67aec69db7f2bac82aaf7bd640c715"
+    },
+    "spine": {
+      "path": "artwork/spines/200.jpg",
+      "width": 89,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "200",
+      "source_item_id": "8954681700",
+      "edition": "기본",
+      "sha256": "070e73599cb9536ccfb16f598025c0be24a93a236c523c71c8feb8e83a375742"
+    }
+  },
+  "201": {
+    "front": {
+      "path": "artwork/covers/201.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "201",
+      "source_item_id": "8954681816",
+      "edition": "기본",
+      "sha256": "76322b860e2b8eea088f5d4d28008a7538fccd9f1cccb7be2af15a1b7cdfe40f"
+    },
+    "spine": {
+      "path": "artwork/spines/201.jpg",
+      "width": 129,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "201",
+      "source_item_id": "8954681816",
+      "edition": "기본",
+      "sha256": "9b58a5c14ea65eab32e4cbd94137b8c6f975174d83c8e2251de3e5d517fac454"
+    }
+  },
+  "202": {
+    "front": {
+      "path": "artwork/covers/202.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "202",
+      "source_item_id": "8954682359",
+      "edition": "기본",
+      "sha256": "0171fbe8d60df499cfc9c1850ff41dc262f132b34aa8cb15c7f700044c6c8c60"
+    },
+    "spine": {
+      "path": "artwork/spines/202.jpg",
+      "width": 105,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "202",
+      "source_item_id": "8954682359",
+      "edition": "기본",
+      "sha256": "72f712dd4882814e886dea37014c0ea02588945c7acdf41030f783381b2661c0"
+    }
+  },
+  "203": {
+    "front": {
+      "path": "artwork/covers/203.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "203",
+      "source_item_id": "8954682758",
+      "edition": "기본",
+      "sha256": "e51efd789f6112b4605d0442b5d70e554074e00321802dff5d075b4460c7ae2d"
+    },
+    "spine": {
+      "path": "artwork/spines/203.jpg",
+      "width": 28,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "203",
+      "source_item_id": "8954682758",
+      "edition": "기본",
+      "sha256": "47eab73103633488726fe258f77950a5e922289ff260dc57d0ad5b0ee1ec1c69"
+    }
+  },
+  "204": {
+    "front": {
+      "path": "artwork/covers/204.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "204",
+      "source_item_id": "8954683606",
+      "edition": "기본",
+      "sha256": "22b00052786f9b4f406a1ff5d390299fdfb4400f83b140f80f276663d679f6f6"
+    },
+    "spine": {
+      "path": "artwork/spines/204.jpg",
+      "width": 114,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "204",
+      "source_item_id": "8954683606",
+      "edition": "기본",
+      "sha256": "f559268578ccbfe767a292305e2f825cdb09a47fa1a38d757a281095929cb6f8"
+    }
+  },
+  "205": {
+    "front": {
+      "path": "artwork/covers/205.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "205",
+      "source_item_id": "8954683436",
+      "edition": "기본",
+      "sha256": "cf095441c2feb25df0306c24fbc8bfb0bdd846b37f928219e5b0a2a1af5be105"
+    },
+    "spine": {
+      "path": "artwork/spines/205.jpg",
+      "width": 97,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "205",
+      "source_item_id": "8954683436",
+      "edition": "기본",
+      "sha256": "6472a54d9a15eceba2054128480c75bcc1503b43185ff2fe701a29fe8acae25c"
+    }
+  },
+  "206": {
+    "front": {
+      "path": "artwork/covers/206.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "206",
+      "source_item_id": "8954683444",
+      "edition": "기본",
+      "sha256": "7b216789186cd9126ba1a7c6ab90306a17197eddbf274ab9a5a91d24615975a7"
+    },
+    "spine": {
+      "path": "artwork/spines/206.jpg",
+      "width": 94,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "206",
+      "source_item_id": "8954683444",
+      "edition": "기본",
+      "sha256": "d7f70e3674e4530123873a9370c1c3cf39a4f029c62a22328079ff82f3407217"
+    }
+  },
+  "207": {
+    "front": {
+      "path": "artwork/covers/207.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "207",
+      "source_item_id": "8954683703",
+      "edition": "기본",
+      "sha256": "124395aec5dcfccd4963144710d7c04b1306bc4ece215b650ceac1f9ad2e2b98"
+    },
+    "spine": {
+      "path": "artwork/spines/207.jpg",
+      "width": 107,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "207",
+      "source_item_id": "8954683703",
+      "edition": "기본",
+      "sha256": "a2b68e8a68be522e801148500bf3d7fa3d48fa0b34ef5786419158e73d015906"
+    }
+  },
+  "208": {
+    "front": {
+      "path": "artwork/covers/208.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "208",
+      "source_item_id": "8954685056",
+      "edition": "기본",
+      "sha256": "cc685db2b5dc0dd94ed5b13dc8986ebb329c2fe80f53e3f90ae16c2bcab76ca5"
+    },
+    "spine": {
+      "path": "artwork/spines/208.jpg",
+      "width": 71,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "208",
+      "source_item_id": "8954685056",
+      "edition": "기본",
+      "sha256": "10766cf11b77f43030e7fef91e22ff165251b28df208550ed6c9b0e19fc73a3e"
+    }
+  },
+  "209": {
+    "front": {
+      "path": "artwork/covers/209.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "209",
+      "source_item_id": "8954686249",
+      "edition": "기본",
+      "sha256": "3d7b994ea45755d8dc2274052b46f790f3b361d399fef7b1752441e2e20ab95f"
+    },
+    "spine": {
+      "path": "artwork/spines/209.jpg",
+      "width": 71,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "209",
+      "source_item_id": "8954686249",
+      "edition": "기본",
+      "sha256": "ba78a813623439c1126420a6bde6bb91dcc29c39bb05ffd016e32205532d1312"
+    }
+  },
+  "210": {
+    "front": {
+      "path": "artwork/covers/210.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "210",
+      "source_item_id": "8954686508",
+      "edition": "기본",
+      "sha256": "ab1972df76213e548aa32c7acab92d38277d9d9b4eb53a27f133be133e92ebb5"
+    },
+    "spine": {
+      "path": "artwork/spines/210.jpg",
+      "width": 70,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "210",
+      "source_item_id": "8954686508",
+      "edition": "기본",
+      "sha256": "c7f3f07a46c165dfb130b61544f676f1341006e17061a8d9b6356098639f8a84"
+    }
+  },
+  "211": {
+    "front": {
+      "path": "artwork/covers/211.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "211",
+      "source_item_id": "8954686788",
+      "edition": "기본",
+      "sha256": "c2daa4ae2a24deb2a28f77baff5ec346d823552a31276ccf4dd41549d8798cbb"
+    },
+    "spine": {
+      "path": "artwork/spines/211.jpg",
+      "width": 55,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "211",
+      "source_item_id": "8954686788",
+      "edition": "기본",
+      "sha256": "0172ae3ac6bdefa81eeddbf843a4e8b62e0bd63c46d7e10bc9cc4bf1c0d0d4ee"
+    }
+  },
+  "212": {
+    "front": {
+      "path": "artwork/covers/212.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "212",
+      "source_item_id": "8954686877",
+      "edition": "기본",
+      "sha256": "0cb7b2a320506d22b4d1c3c85bcae48c97e0db5850958b557c2f34de7213b2bf"
+    },
+    "spine": {
+      "path": "artwork/spines/212.jpg",
+      "width": 30,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "212",
+      "source_item_id": "8954686877",
+      "edition": "기본",
+      "sha256": "490a13d36531b06950c44c0da8c3f70a8fb840e438bcc372df34c345b961c7ab"
+    }
+  },
+  "213": {
+    "front": {
+      "path": "artwork/covers/213.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "213",
+      "source_item_id": "895464175X",
+      "edition": "기본",
+      "sha256": "fe7e1f11d07f745bc04d178ca8ea2a6aa87182e8689d0bb47276a33e6f8a93fe"
+    },
+    "spine": {
+      "path": "artwork/spines/213.jpg",
+      "width": 32,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "213",
+      "source_item_id": "895464175X",
+      "edition": "기본",
+      "sha256": "5a2218538d2f57d0953a2ef45c0516ab802780ded59e5b8579eaf61cfe32ac1d"
+    }
+  },
+  "214": {
+    "front": {
+      "path": "artwork/covers/214.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "214",
+      "source_item_id": "8954687733",
+      "edition": "기본",
+      "sha256": "b8e7c665b57e01fde46705e8d8d564535dfa4e2eed0367eb479881dda15f834f"
+    },
+    "spine": {
+      "path": "artwork/spines/214.jpg",
+      "width": 45,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "214",
+      "source_item_id": "8954687733",
+      "edition": "기본",
+      "sha256": "3adb64e09fbf632c2e5f8c3359d740d45b5857dca8fd1e4cb1f55d44321250d2"
+    }
+  },
+  "215": {
+    "front": {
+      "path": "artwork/covers/215.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "215",
+      "source_item_id": "895468789X",
+      "edition": "기본",
+      "sha256": "83501ffafabde363a04e5bcf39dc8a5c144ac9db39ff803e903bf3f3868b580f"
+    },
+    "spine": {
+      "path": "artwork/spines/215.jpg",
+      "width": 47,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "215",
+      "source_item_id": "895468789X",
+      "edition": "기본",
+      "sha256": "1be075b2953a3df6f522dd37c6e2af4612f020815d1924f655cf2026b06f2791"
+    }
+  },
+  "216": {
+    "front": {
+      "path": "artwork/covers/216.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "216",
+      "source_item_id": "8954699871",
+      "edition": "기본",
+      "sha256": "c60383fe8835d7c00ea11d3d5d15b9bbe3e6aeb5eaa0f2b133d7c492f6feeb75"
+    },
+    "spine": {
+      "path": "artwork/spines/216.jpg",
+      "width": 89,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "216",
+      "source_item_id": "8954699871",
+      "edition": "기본",
+      "sha256": "8563ed354dd2c6eea880dc094d18ec9fe49f38c5d553ca4286358f374c0c4d70"
+    }
+  },
+  "217": {
+    "front": {
+      "path": "artwork/covers/217.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "217",
+      "source_item_id": "8954688276",
+      "edition": "기본",
+      "sha256": "3f886cfdf24d5d4062cbe88e3c1d4dc7c0ef062a5fa623af235421ac5b344312"
+    },
+    "spine": {
+      "path": "artwork/spines/217.jpg",
+      "width": 79,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "217",
+      "source_item_id": "8954688276",
+      "edition": "기본",
+      "sha256": "90251054f88c20cececde9964fa7682bdec036a4b3a31f44e140eb8e2ed4b5e2"
+    }
+  },
+  "218": {
+    "front": {
+      "path": "artwork/covers/218.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "218",
+      "source_item_id": "8954688284",
+      "edition": "기본",
+      "sha256": "45f74320dc1cb2f3f358ad2410bd27fbc194893fac9396388140ff713a38b7f7"
+    },
+    "spine": {
+      "path": "artwork/spines/218.jpg",
+      "width": 71,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "218",
+      "source_item_id": "8954688284",
+      "edition": "기본",
+      "sha256": "c979d1f7f5f642e26c0e7308af1c05d7e084037d8c6820bca9ecdd28968f7e12"
+    }
+  },
+  "219": {
+    "front": {
+      "path": "artwork/covers/219.jpg",
+      "width": 500,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "219",
+      "source_item_id": "8954643477",
+      "edition": "기본",
+      "sha256": "72cd8042b779a45213b10e24a701a019a9c177a28937f7f79802ef1abb17a5fd"
+    },
+    "spine": {
+      "path": "artwork/spines/219.jpg",
+      "width": 33,
+      "height": 751,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "219",
+      "source_item_id": "8954643477",
+      "edition": "기본",
+      "sha256": "f6da89e7379d2efd687d2a4cb08697a80fc4787659a1996fee98b67fecd039cc"
+    }
+  },
+  "220": {
+    "front": {
+      "path": "artwork/covers/220.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "220",
+      "source_item_id": "8954688764",
+      "edition": "기본",
+      "sha256": "e67a5ced2212a9fe041fd5f2c9458b572e5ce9ebb4137ae0f96852382dadb62b"
+    },
+    "spine": {
+      "path": "artwork/spines/220.jpg",
+      "width": 62,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "220",
+      "source_item_id": "8954688764",
+      "edition": "기본",
+      "sha256": "0ecc3023497b512c8ec3b3067115fedee5030b8481f055b4e0a4cd0c9cf95ffd"
+    }
+  },
+  "221": {
+    "front": {
+      "path": "artwork/covers/221.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "221",
+      "source_item_id": "8954690432",
+      "edition": "기본",
+      "sha256": "9287f74580f906e648e15c5d6eca8682b7ef3320303722b5d07bad91b8e79351"
+    },
+    "spine": {
+      "path": "artwork/spines/221.jpg",
+      "width": 39,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "221",
+      "source_item_id": "8954690432",
+      "edition": "기본",
+      "sha256": "0f38e484e81305d55a6bf25463a125bc5bad3dd67faee626523a251943c3788c"
+    }
+  },
+  "222": {
+    "front": {
+      "path": "artwork/covers/222.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "222",
+      "source_item_id": "8954690483",
+      "edition": "기본",
+      "sha256": "63fd620b46b92098c48f9ed7316f5d76e5271da520e509a989996ee55716f00f"
+    },
+    "spine": {
+      "path": "artwork/spines/222.jpg",
+      "width": 102,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "222",
+      "source_item_id": "8954690483",
+      "edition": "기본",
+      "sha256": "24105e26a4d223dc61abf81b05cd38c17797e5e7184fbbca1b3001e260c27a67"
+    }
+  },
+  "223": {
+    "front": {
+      "path": "artwork/covers/223.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "223",
+      "source_item_id": "8954690793",
+      "edition": "기본",
+      "sha256": "9a3821ddb9670b24089c1ff2aa2e1593c140ef921d4d6448f34acb7bf666ac16"
+    },
+    "spine": {
+      "path": "artwork/spines/223.jpg",
+      "width": 93,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "223",
+      "source_item_id": "8954690793",
+      "edition": "기본",
+      "sha256": "ce7282ba1142833af52e6a1387dbd2e111a8450fc7a151fbcfb8411d4bc683c0"
+    }
+  },
+  "224": {
+    "front": {
+      "path": "artwork/covers/224.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "224",
+      "source_item_id": "8954689477",
+      "edition": "기본",
+      "sha256": "5d26a28e1d05cd6b93e08d086fe847746c5d3e3933b6c279cf6cfb2dc97c2899"
+    },
+    "spine": {
+      "path": "artwork/spines/224.jpg",
+      "width": 36,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "224",
+      "source_item_id": "8954689477",
+      "edition": "기본",
+      "sha256": "d74a19596d71631f848392891f27ce260f85530505b3e64794f5b6e3c86ef480"
+    }
+  },
+  "225": {
+    "front": {
+      "path": "artwork/covers/225.jpg",
+      "width": 500,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "225",
+      "source_item_id": "8954691463",
+      "edition": "기본",
+      "sha256": "0d5ce93096eb179aad7bc731fdac660d2840445049fb79eb4a4f94c3ebfedf17"
+    },
+    "spine": {
+      "path": "artwork/spines/225.jpg",
+      "width": 85,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "225",
+      "source_item_id": "8954691463",
+      "edition": "기본",
+      "sha256": "fb8e2dbda5453ccf07ace301a874885717f89bb54a2144bb23db2cc300e1990e"
+    }
+  },
+  "226": {
+    "front": {
+      "path": "artwork/covers/226.jpg",
+      "width": 500,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "226",
+      "source_item_id": "8954691471",
+      "edition": "기본",
+      "sha256": "c1f1586ed1df5d8f6f49a229c4c6ba3aefdc736688016ff0c2784ab18e73ca01"
+    },
+    "spine": {
+      "path": "artwork/spines/226.jpg",
+      "width": 85,
+      "height": 755,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "226",
+      "source_item_id": "8954691471",
+      "edition": "기본",
+      "sha256": "c5233548b109fdc708d187472c5de46c043120ec3f1f51042f8604d256f20079"
+    }
+  },
+  "227": {
+    "front": {
+      "path": "artwork/covers/227.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "227",
+      "source_item_id": "895469148X",
+      "edition": "기본",
+      "sha256": "21e6221698e353a0dce302dd4150cde62dd1bb953e7f3060c01a0d109d9b195c"
+    },
+    "spine": {
+      "path": "artwork/spines/227.jpg",
+      "width": 102,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "227",
+      "source_item_id": "895469148X",
+      "edition": "기본",
+      "sha256": "77eb56420edfa27bdba1bbe08d3c1b11a4cad23789f65d0d3e4e001afd6e328e"
+    }
+  },
+  "228": {
+    "front": {
+      "path": "artwork/covers/228.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "228",
+      "source_item_id": "8954691536",
+      "edition": "기본",
+      "sha256": "823d4422e5cc9ae90c3f09419e74fdb1f2d5de5abb42e8dd42d25240a6b3ede1"
+    },
+    "spine": {
+      "path": "artwork/spines/228.jpg",
+      "width": 56,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "228",
+      "source_item_id": "8954691536",
+      "edition": "기본",
+      "sha256": "22940fbcee071851429c12b8410aff6abe39b21f24edd36f25f852f49c9f81db"
+    }
+  },
+  "229": {
+    "front": {
+      "path": "artwork/covers/229.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "229",
+      "source_item_id": "8954692346",
+      "edition": "기본",
+      "sha256": "0a205f13ebd3656c08f66eb336dbbc6b91c34cbec1588821f98e06d826d66149"
+    },
+    "spine": {
+      "path": "artwork/spines/229.jpg",
+      "width": 121,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "229",
+      "source_item_id": "8954692346",
+      "edition": "기본",
+      "sha256": "6537139715029f0530226cbdfac7444c0689f6faf4d3c44b64a0769c03ee6b02"
+    }
+  },
+  "230": {
+    "front": {
+      "path": "artwork/covers/230.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "230",
+      "source_item_id": "8954692583",
+      "edition": "기본",
+      "sha256": "ef1d6589568332ed8819ec784037eb385c07f354f33edc2ba9a8c8ab706187fe"
+    },
+    "spine": {
+      "path": "artwork/spines/230.jpg",
+      "width": 42,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "230",
+      "source_item_id": "8954692583",
+      "edition": "기본",
+      "sha256": "68f2ffc592282e6931442de37b8f535aefad610d1b928cd29930891e6f13f450"
+    }
+  },
+  "231": {
+    "front": {
+      "path": "artwork/covers/231.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "231",
+      "source_item_id": "8954699189",
+      "edition": "기본",
+      "sha256": "f766265da52a046a93da70e9295b1d704d71ebf2fbd97ce56d6138a50fc0c9e0"
+    },
+    "spine": {
+      "path": "artwork/spines/231.jpg",
+      "width": 49,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "231",
+      "source_item_id": "8954699189",
+      "edition": "기본",
+      "sha256": "21722f720e033a30790c074ea0ca557ec676a7e1a667f63b56e675e782fd4635"
+    }
+  },
+  "232": {
+    "front": {
+      "path": "artwork/covers/232.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "232",
+      "source_item_id": "8954694101",
+      "edition": "기본",
+      "sha256": "a0de649e573881a5afa9554f23a1d6fe7d58d2a27d455b9fe95b3b8572388906"
+    },
+    "spine": {
+      "path": "artwork/spines/232.jpg",
+      "width": 62,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "232",
+      "source_item_id": "8954694101",
+      "edition": "기본",
+      "sha256": "e1ffbbddea9c23f7a55f52041fc799ca535e2f81686324ebf45bba35666cd3a8"
+    }
+  },
+  "233": {
+    "front": {
+      "path": "artwork/covers/233.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "233",
+      "source_item_id": "K112137223",
+      "edition": "기본",
+      "sha256": "b63dba5216c1550da7c8da5c3e77ecffd804ea6f814c127ce883772c1a0bbe9b"
+    },
+    "spine": {
+      "path": "artwork/spines/233.jpg",
+      "width": 35,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "233",
+      "source_item_id": "K112137223",
+      "edition": "기본",
+      "sha256": "fd3c8fb979019fb335b57d34ab2f170973a3e2893eca5082350624da12f2b12b"
+    }
+  },
+  "234": {
+    "front": {
+      "path": "artwork/covers/234.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "234",
+      "source_item_id": "8954694756",
+      "edition": "기본",
+      "sha256": "f385b0f3429f7ac0291a47802b1fdcfa2c77aa70fe705147aaac2007163e7f78"
+    },
+    "spine": {
+      "path": "artwork/spines/234.jpg",
+      "width": 28,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "234",
+      "source_item_id": "8954694756",
+      "edition": "기본",
+      "sha256": "75ccd524f6296de3901a2d2ed6a463e6ac46b3532d2daa54cdd20c1f7c01bd94"
+    }
+  },
+  "235": {
+    "front": {
+      "path": "artwork/covers/235.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "235",
+      "source_item_id": "8954694764",
+      "edition": "기본",
+      "sha256": "1110ba9a9c960bb38a3bbc565b42672971a77fc6afa9199699469856f9605223"
+    },
+    "spine": {
+      "path": "artwork/spines/235.jpg",
+      "width": 71,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "235",
+      "source_item_id": "8954694764",
+      "edition": "기본",
+      "sha256": "224c83a834bc2a661c124913cfa75b606569d7b778ee17926915cd86f3e2d33a"
+    }
+  },
+  "236": {
+    "front": {
+      "path": "artwork/covers/236.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "236",
+      "source_item_id": "8954696244",
+      "edition": "기본",
+      "sha256": "bd767e9a645f04a9682713f3778bc469f867eb932bec88691f9da6ea5f1f6c21"
+    },
+    "spine": {
+      "path": "artwork/spines/236.jpg",
+      "width": 66,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "236",
+      "source_item_id": "8954696244",
+      "edition": "기본",
+      "sha256": "21fccc6d871d1de70f2f626c702b805d72decb1dab727840689446ecb9d15a07"
+    }
+  },
+  "237": {
+    "front": {
+      "path": "artwork/covers/237.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "237",
+      "source_item_id": "8954695817",
+      "edition": "기본",
+      "sha256": "2f104ef487b83f609af173198deafb47d08258ad6b257846146ff1c1e61bdb0a"
+    },
+    "spine": {
+      "path": "artwork/spines/237.jpg",
+      "width": 26,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "237",
+      "source_item_id": "8954695817",
+      "edition": "기본",
+      "sha256": "d7e4bb5e09f3af5038c45da184ce0541de5c1786115b233c7bf59d93378becc1"
+    }
+  },
+  "238": {
+    "front": {
+      "path": "artwork/covers/238.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "238",
+      "source_item_id": "8954697151",
+      "edition": "기본",
+      "sha256": "38d13d43514362061bd8ea671ecc0e8784ce36c9285569d9de17709fb97b4e1a"
+    },
+    "spine": {
+      "path": "artwork/spines/238.jpg",
+      "width": 45,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "238",
+      "source_item_id": "8954697151",
+      "edition": "기본",
+      "sha256": "0d71a80e892f14e224e20e65d0825cb746f55ec0b4fce7d967df4bab19e3b8d2"
+    }
+  },
+  "239": {
+    "front": {
+      "path": "artwork/covers/239.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "239",
+      "source_item_id": "8954696856",
+      "edition": "기본",
+      "sha256": "2edda72d922d690aab1e35d6331b0c3f7b46b6c89b94aa78ae63d1714b3abc68"
+    },
+    "spine": {
+      "path": "artwork/spines/239.jpg",
+      "width": 117,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "239",
+      "source_item_id": "8954696856",
+      "edition": "기본",
+      "sha256": "f8a43ed82f9f5d65697bfe55c909e59f0f99975ec64daeb63206726e41744903"
+    }
+  },
+  "240": {
+    "front": {
+      "path": "artwork/covers/240.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "240",
+      "source_item_id": "8954696864",
+      "edition": "기본",
+      "sha256": "f7858149daa488ded4f96459a82cf2454cfaf2452ec7af65139c9400660044c1"
+    },
+    "spine": {
+      "path": "artwork/spines/240.jpg",
+      "width": 117,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "240",
+      "source_item_id": "8954696864",
+      "edition": "기본",
+      "sha256": "b55a653c3d7c29d6d211158617fb499d1a01c4c363f7390c4fd0d4a17f47d236"
+    }
+  },
+  "241": {
+    "front": {
+      "path": "artwork/covers/241.jpg",
+      "width": 500,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "241",
+      "source_item_id": "8954697631",
+      "edition": "기본",
+      "sha256": "481aa75f2c5bba9227da5c7392b65b3f4f2bd2cdd3595ffaa30f48efc20535d0"
+    },
+    "spine": {
+      "path": "artwork/spines/241.jpg",
+      "width": 75,
+      "height": 748,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "241",
+      "source_item_id": "8954697631",
+      "edition": "기본",
+      "sha256": "71f307154d6d23ff0e7749163249cf468f63139e5461620501fbf09e8b124866"
+    }
+  },
+  "242": {
+    "front": {
+      "path": "artwork/covers/242.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "242",
+      "source_item_id": "8954697925",
+      "edition": "기본",
+      "sha256": "394ca09e92a459c3c98bd92440e38762ee9b3d841f4edd18a4e05b2bed8e47e6"
+    },
+    "spine": {
+      "path": "artwork/spines/242.jpg",
+      "width": 85,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "242",
+      "source_item_id": "8954697925",
+      "edition": "기본",
+      "sha256": "343330c30349819652c90434c638df69b89ae9b3c588b525ca060eea90d4f502"
+    }
+  },
+  "243": {
+    "front": {
+      "path": "artwork/covers/243.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "243",
+      "source_item_id": "8954698956",
+      "edition": "기본",
+      "sha256": "964ac9ec8e3a89b6b378bb34825e555ef1d181b67f91e2b6c5828c5b4ebbcf18"
+    },
+    "spine": {
+      "path": "artwork/spines/243.jpg",
+      "width": 114,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "243",
+      "source_item_id": "8954698956",
+      "edition": "기본",
+      "sha256": "6e8c953a3568fdc598aa2f74b184a6e5677007c6d76306de9106edd823ad7249"
+    }
+  },
+  "244": {
+    "front": {
+      "path": "artwork/covers/244.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "244",
+      "source_item_id": "8954698964",
+      "edition": "기본",
+      "sha256": "d20f0be95ca77ee8b9581f48bc428c779be9a3529f146c31ead5d559573730fa"
+    },
+    "spine": {
+      "path": "artwork/spines/244.jpg",
+      "width": 130,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "244",
+      "source_item_id": "8954698964",
+      "edition": "기본",
+      "sha256": "987ffa4b4677feee86e965616ba2507ad44a07ed68b7802e41eba80a540b79e6"
+    }
+  },
+  "245": {
+    "front": {
+      "path": "artwork/covers/245.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "245",
+      "source_item_id": "8954698867",
+      "edition": "기본",
+      "sha256": "a40a3542364419a50fd02f284459e5256b1d7fb7866b0b1cf3bf241bcad72d9c"
+    },
+    "spine": {
+      "path": "artwork/spines/245.jpg",
+      "width": 46,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "245",
+      "source_item_id": "8954698867",
+      "edition": "기본",
+      "sha256": "bab570abe633f179c68254655439443d41694d2caef872abf9eb762335c47a25"
+    }
+  },
+  "246": {
+    "front": {
+      "path": "artwork/covers/246.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "246",
+      "source_item_id": "8954646360",
+      "edition": "기본",
+      "sha256": "626a6bb8b68114f886b6a2f67d8e9bb9d2a16400ffdd95dc026ee4f35af57601"
+    },
+    "spine": {
+      "path": "artwork/spines/246.jpg",
+      "width": 69,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "246",
+      "source_item_id": "8954646360",
+      "edition": "기본",
+      "sha256": "04297ab438c6021a4440466d0d804724b6088bbf868c7eeb63bee2b4f3c4643f"
+    }
+  },
+  "247": {
+    "front": {
+      "path": "artwork/covers/247.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "247",
+      "source_item_id": "K282931968",
+      "edition": "기본",
+      "sha256": "80b37100a2c5c693691a43c10be1b49a544ce7e767b3a7296df025f4c119ee2a"
+    },
+    "spine": {
+      "path": "artwork/spines/247.jpg",
+      "width": 49,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "247",
+      "source_item_id": "K282931968",
+      "edition": "기본",
+      "sha256": "bc2acafcba0ae3ecb947c90bdf102061335e53ccf3623a2c85bcd222b8c05004"
+    }
+  },
+  "248": {
+    "front": {
+      "path": "artwork/covers/248.jpg",
+      "width": 500,
+      "height": 727,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "248",
+      "source_item_id": "E672533401",
+      "edition": "기본",
+      "sha256": "6ae33f609dae6609a2e8863279638000b95b961661ae6fd786780b69a2db852a"
+    }
+  },
+  "249": {
+    "front": {
+      "path": "artwork/covers/249.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "249",
+      "source_item_id": "K852932100",
+      "edition": "기본",
+      "sha256": "120025bf3a5891493fb9ca3020357fd57b85233b614ac7e59a577ca5b98dc21f"
+    },
+    "spine": {
+      "path": "artwork/spines/249.jpg",
+      "width": 46,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "249",
+      "source_item_id": "K852932100",
+      "edition": "기본",
+      "sha256": "6a438ba4333ecd5ef5b461a01edb96548a3c526ffc7b1e6dc16db73a2a1b46e8"
+    }
+  },
+  "250": {
+    "front": {
+      "path": "artwork/covers/250.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "250",
+      "source_item_id": "K122933169",
+      "edition": "기본",
+      "sha256": "b7d7c7d33b1c77ecfa481c1126dba69ed57613aef822cca27d51b5c64e7fddc5"
+    },
+    "spine": {
+      "path": "artwork/spines/250.jpg",
+      "width": 60,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "250",
+      "source_item_id": "K122933169",
+      "edition": "기본",
+      "sha256": "fb6942577e7e7c5f3e32f2ef62e2c9625e32f227d536bf96a159e8c894e478f1"
+    }
+  },
+  "251": {
+    "front": {
+      "path": "artwork/covers/251.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "251",
+      "source_item_id": "K382934124",
+      "edition": "기본",
+      "sha256": "536f1dde7d9f81ebc56c4ce7fbec8d0eeff9e48714cab8ef2d2a53adda5b2e78"
+    },
+    "spine": {
+      "path": "artwork/spines/251.jpg",
+      "width": 71,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "251",
+      "source_item_id": "K382934124",
+      "edition": "기본",
+      "sha256": "91e42e72667572eb343ebe18d7935a104ca1e32f633568106099ae48c24fe9f0"
+    }
+  },
+  "252": {
+    "front": {
+      "path": "artwork/covers/252.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "252",
+      "source_item_id": "K512934124",
+      "edition": "기본",
+      "sha256": "1c58c9621db7a8d578a3bada1b0331e18dbe689aaa0b72600c4b576e9d77698e"
+    },
+    "spine": {
+      "path": "artwork/spines/252.jpg",
+      "width": 93,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "252",
+      "source_item_id": "K512934124",
+      "edition": "기본",
+      "sha256": "f5f8538d01bc61bd33ceb68b05e27e24d218505541ba51d18ff85705d6c558eb"
+    }
+  },
+  "253": {
+    "front": {
+      "path": "artwork/covers/253.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "253",
+      "source_item_id": "K322934124",
+      "edition": "기본",
+      "sha256": "f1df9596f1a850d4a7dd8e89a44f2005dcd8275610a0c9a8746fc33c4421a959"
+    },
+    "spine": {
+      "path": "artwork/spines/253.jpg",
+      "width": 108,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "253",
+      "source_item_id": "K322934124",
+      "edition": "기본",
+      "sha256": "7db79bea139ba5b930afd52d5a48479441adff216e5d99854e15c8aac050dd40"
+    }
+  },
+  "254": {
+    "front": {
+      "path": "artwork/covers/254.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "254",
+      "source_item_id": "K412934609",
+      "edition": "기본",
+      "sha256": "8ce1f0c40eb87143f6be17df329a74e9ab0b2989a4d1b867aea53d92b58bc50f"
+    },
+    "spine": {
+      "path": "artwork/spines/254.jpg",
+      "width": 60,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "254",
+      "source_item_id": "K412934609",
+      "edition": "기본",
+      "sha256": "526d51f5661d6530ee0cea9baf2e0e2e5f2c01e76a52183ce00e122ab599b60a"
+    }
+  },
+  "255": {
+    "front": {
+      "path": "artwork/covers/255.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "255",
+      "source_item_id": "K532035501",
+      "edition": "기본",
+      "sha256": "8f11ca47160f9174f2645c90422be52bb2ba8320fa743cfe3a413fe198531a74"
+    },
+    "spine": {
+      "path": "artwork/spines/255.jpg",
+      "width": 85,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "255",
+      "source_item_id": "K532035501",
+      "edition": "기본",
+      "sha256": "3563a20006ac0df891d6ed4c9cfe1e83947fda50ae1f0ddcacaf28919f36135e"
+    }
+  },
+  "256": {
+    "front": {
+      "path": "artwork/covers/256.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "256",
+      "source_item_id": "K422035621",
+      "edition": "기본",
+      "sha256": "76a431008957787792e691d0a7cfdba79c3ff0226d22aaaab274030919cccca6"
+    },
+    "spine": {
+      "path": "artwork/spines/256.jpg",
+      "width": 57,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "256",
+      "source_item_id": "K422035621",
+      "edition": "기본",
+      "sha256": "e9008db48a9f88070b836aea098d2e13550208ec8180ae534ed07fe23d333915"
+    }
+  },
+  "257": {
+    "front": {
+      "path": "artwork/covers/257.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "257",
+      "source_item_id": "K292036570",
+      "edition": "기본",
+      "sha256": "6d66933191b2d4ba10058fe0656cfa0145c1c91bd079c22d5205014590a063ae"
+    },
+    "spine": {
+      "path": "artwork/spines/257.jpg",
+      "width": 49,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "257",
+      "source_item_id": "K292036570",
+      "edition": "기본",
+      "sha256": "599faf5e6116b5647dfff3c1e03e6136f0489c93c507e572a038abd4d5a39d1c"
+    }
+  },
+  "258": {
+    "front": {
+      "path": "artwork/covers/258.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "258",
+      "source_item_id": "K822037470",
+      "edition": "기본",
+      "sha256": "c477e464a17958e60236e6518fc0df264d70c7cc0e536c88d2b5b1ef3d210b5a"
+    },
+    "spine": {
+      "path": "artwork/spines/258.jpg",
+      "width": 63,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "258",
+      "source_item_id": "K822037470",
+      "edition": "기본",
+      "sha256": "11b23d21e37539bced6e1769866c789815c98f22774c399fcb79bfbba7f37bfe"
+    }
+  },
+  "259": {
+    "front": {
+      "path": "artwork/covers/259.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "259",
+      "source_item_id": "K042037701",
+      "edition": "기본",
+      "sha256": "8073aabe18aa71163b4f872791b6534b94442332fb9ef9f32d63c424f0a3a436"
+    },
+    "spine": {
+      "path": "artwork/spines/259.jpg",
+      "width": 90,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "259",
+      "source_item_id": "K042037701",
+      "edition": "기본",
+      "sha256": "45478678e0424d3187c2a1abf44bf15a89dabd0f28d92ef394d81bb78dd96640"
+    }
+  },
+  "260": {
+    "front": {
+      "path": "artwork/covers/260.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "260",
+      "source_item_id": "K572038405",
+      "edition": "기본",
+      "sha256": "22874061b1e5ed72899ad72403047c042a2ec4ead8a36e7222520c7754708b6f"
+    },
+    "spine": {
+      "path": "artwork/spines/260.jpg",
+      "width": 28,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "260",
+      "source_item_id": "K572038405",
+      "edition": "기본",
+      "sha256": "8c9ed3f740532e0394eaa4957d77696692f352da7a97ff456b3cc1b2e89b610e"
+    }
+  },
+  "261": {
+    "front": {
+      "path": "artwork/covers/261.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "261",
+      "source_item_id": "K952038523",
+      "edition": "기본",
+      "sha256": "f22632606a7f8c67dbdd11f44787d72295b96c1f50e2a8e7f3c3284ccc174324"
+    },
+    "spine": {
+      "path": "artwork/spines/261.jpg",
+      "width": 71,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "261",
+      "source_item_id": "K952038523",
+      "edition": "기본",
+      "sha256": "4ac89ad1618555f9ee0f817736d323fe07064123413f487322068dd9f62ad6cc"
+    }
+  },
+  "262": {
+    "front": {
+      "path": "artwork/covers/262.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "262",
+      "source_item_id": "K762039675",
+      "edition": "기본",
+      "sha256": "8f83c76c57c4984f6fee8be4ab042536242a9ab07f759caff7cdcfa0b33c8b95"
+    },
+    "spine": {
+      "path": "artwork/spines/262.jpg",
+      "width": 48,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "262",
+      "source_item_id": "K762039675",
+      "edition": "기본",
+      "sha256": "9cbfd0566bf1823d0bb3ef3551d660bbd53c9dc9e97a931cacd1992ec12c445c"
+    }
+  },
+  "263": {
+    "front": {
+      "path": "artwork/covers/263.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "263",
+      "source_item_id": "K452030089",
+      "edition": "기본",
+      "sha256": "f0e10fd35d612201dd45b2db653f552df54310c40d3e5d1a7ffcefe37799d661"
+    },
+    "spine": {
+      "path": "artwork/spines/263.jpg",
+      "width": 28,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "263",
+      "source_item_id": "K452030089",
+      "edition": "기본",
+      "sha256": "f9781643c5f20c5e78c11393f3f9316d73a4c7ca6d02eebd45bbb29b06a6b1b7"
+    }
+  },
+  "264": {
+    "front": {
+      "path": "artwork/covers/264.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "264",
+      "source_item_id": "K152030408",
+      "edition": "기본",
+      "sha256": "862ae206b6ecac6b5c5dc8f254805129cbf81e1f634d5a1de33ac95166935a34"
+    },
+    "spine": {
+      "path": "artwork/spines/264.jpg",
+      "width": 71,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "264",
+      "source_item_id": "K152030408",
+      "edition": "기본",
+      "sha256": "592b3cc740927c7d6ed9c3f6b4a7df0937d4741bf58b79220adef64fb9f41365"
+    }
+  },
+  "265": {
+    "front": {
+      "path": "artwork/covers/265.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "265",
+      "source_item_id": "K502030406",
+      "edition": "기본",
+      "sha256": "a6bcda5faedff9e82be18e1d9ab66d49b5504335f4d4ba5c37de9e38371108a3"
+    },
+    "spine": {
+      "path": "artwork/spines/265.jpg",
+      "width": 103,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "265",
+      "source_item_id": "K502030406",
+      "edition": "기본",
+      "sha256": "fda1427c0c8baf708ed31caeb8ccde699725b0aa1d7f0e53fa6420dd5ba568eb"
+    }
+  },
+  "266": {
+    "front": {
+      "path": "artwork/covers/266.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "266",
+      "source_item_id": "K932030407",
+      "edition": "기본",
+      "sha256": "95356eca66a8bf8e2ee14b2df5aff2cfe85299be175b417297d0f3eb634af4b2"
+    },
+    "spine": {
+      "path": "artwork/spines/266.jpg",
+      "width": 125,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "266",
+      "source_item_id": "K932030407",
+      "edition": "기본",
+      "sha256": "8c17eae2b4b50324058fd10a9e7f2e5907f1bdec7004f92b0a07c8631137e827"
+    }
+  },
+  "267": {
+    "front": {
+      "path": "artwork/covers/267.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "267",
+      "source_item_id": "K102030407",
+      "edition": "기본",
+      "sha256": "1fd965da5657df1e334407da91b6c8be89739134973201b6fcf4fbf6b45f172f"
+    },
+    "spine": {
+      "path": "artwork/spines/267.jpg",
+      "width": 139,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "267",
+      "source_item_id": "K102030407",
+      "edition": "기본",
+      "sha256": "6f3fe597355b76522f3d3f197b3e69ee8b681412321a812f8c9a48b63fed3e7b"
+    }
+  },
+  "268": {
+    "front": {
+      "path": "artwork/covers/268.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "268",
+      "source_item_id": "K022031498",
+      "edition": "기본",
+      "sha256": "ddb5669e14ab0748cb1dc610a6141cdc4865a32ef0e72c10626571b5465dca0b"
+    },
+    "spine": {
+      "path": "artwork/spines/268.jpg",
+      "width": 64,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "268",
+      "source_item_id": "K022031498",
+      "edition": "기본",
+      "sha256": "650d76593205570bd4db597936f446217b727e3963acb65c1038e8228f46ab1a"
+    }
+  },
+  "269": {
+    "front": {
+      "path": "artwork/covers/269.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "269",
+      "source_item_id": "K112031021",
+      "edition": "기본",
+      "sha256": "91e910a30dd642da60fd9836cf21d3338a022c91de3cd5da38a1f42c614ab323"
+    },
+    "spine": {
+      "path": "artwork/spines/269.jpg",
+      "width": 101,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "269",
+      "source_item_id": "K112031021",
+      "edition": "기본",
+      "sha256": "31e554b8fccfee2dcabc0474fbfd73ebd2d0bdd8c5d431416f712ae16cc27e91"
+    }
+  },
+  "270": {
+    "front": {
+      "path": "artwork/covers/270.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "270",
+      "source_item_id": "K212031323",
+      "edition": "기본",
+      "sha256": "83ff1df7579ee6184a87748df26225c82e83b583fab6a7e93d15c1b634032d6f"
+    },
+    "spine": {
+      "path": "artwork/spines/270.jpg",
+      "width": 114,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "270",
+      "source_item_id": "K212031323",
+      "edition": "기본",
+      "sha256": "687d34f71c1e64911474919b59610d6455d910bc3153e296e127bbef9b6a37ef"
+    }
+  },
+  "271": {
+    "front": {
+      "path": "artwork/covers/271.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "271",
+      "source_item_id": "K302032835",
+      "edition": "기본",
+      "sha256": "8d6f602e32a66c4943fa5bf9354f4b10650b19c5f2cae8274b2af97fe88f51d6"
+    },
+    "spine": {
+      "path": "artwork/spines/271.jpg",
+      "width": 41,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "271",
+      "source_item_id": "K302032835",
+      "edition": "기본",
+      "sha256": "deefeca36dab8eac41ec64f8856883c1cc9575287efde001118fac8e868a0212"
+    }
+  },
+  "272": {
+    "front": {
+      "path": "artwork/covers/272.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "272",
+      "source_item_id": "K622135385",
+      "edition": "기본",
+      "sha256": "5670edba138ec77afc0b8462c79213ef1aca7f45c54bccf8e849420515e67888"
+    },
+    "spine": {
+      "path": "artwork/spines/272.jpg",
+      "width": 47,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "272",
+      "source_item_id": "K622135385",
+      "edition": "기본",
+      "sha256": "379926d1cc1e00c5d48fb1202e8dc88a4cd5bbac558c50c48ceef7d20752761f"
+    }
+  },
+  "273": {
+    "front": {
+      "path": "artwork/covers/273.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "273",
+      "source_item_id": "K762137068",
+      "edition": "기본",
+      "sha256": "95d48f6a27f3c190fd29fb63ff0f9d903544a077acab439a8e4c18038dd22bc7"
+    },
+    "spine": {
+      "path": "artwork/spines/273.jpg",
+      "width": 62,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "273",
+      "source_item_id": "K762137068",
+      "edition": "기본",
+      "sha256": "ea42dcae21ad73c6ab93e432295b9547e8662a93f79136b66dfc381af5ecb592"
+    }
+  },
+  "274": {
+    "front": {
+      "path": "artwork/covers/274.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "274",
+      "source_item_id": "K092138882",
+      "edition": "기본",
+      "sha256": "8caedafbbe0349a1caa8812d1bf39287474ba0fe0ded00528c3164b738af59cf"
+    },
+    "spine": {
+      "path": "artwork/spines/274.jpg",
+      "width": 89,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "274",
+      "source_item_id": "K092138882",
+      "edition": "기본",
+      "sha256": "c99863027cee4cc2011a54e7118d7a86cf4b275e9449a0a8b3914a0eaf3ff74e"
+    }
+  },
+  "275": {
+    "front": {
+      "path": "artwork/covers/275.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "275",
+      "source_item_id": "K252139319",
+      "edition": "기본",
+      "sha256": "92937878f1fb87a5b81e3810fefbc2bf713471b2b6a658742ab95835de9e392d"
+    },
+    "spine": {
+      "path": "artwork/spines/275.jpg",
+      "width": 78,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "275",
+      "source_item_id": "K252139319",
+      "edition": "기본",
+      "sha256": "5b96d1ecc96dade7a8424fc352af32e9ae439eea26c31fc9335cc43558f649b4"
+    }
+  },
+  "276": {
+    "front": {
+      "path": "artwork/covers/276.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "276",
+      "source_item_id": "K622130598",
+      "edition": "기본",
+      "sha256": "43a7b870558092276e3012bb27692418f9931d388e0a738e44629b076420c158"
+    },
+    "spine": {
+      "path": "artwork/spines/276.jpg",
+      "width": 113,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "276",
+      "source_item_id": "K622130598",
+      "edition": "기본",
+      "sha256": "af82a138a983bc190e72a487ac0d04e61fb0df1490e7ca0ef433c0707768b54d"
+    }
+  },
+  "277": {
+    "front": {
+      "path": "artwork/covers/277.jpg",
+      "width": 500,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "277",
+      "source_item_id": "K652130249",
+      "edition": "기본",
+      "sha256": "62aea615a5db42dfeaf10d4c27ceaa43991d6fc16d77bec2e6b1b0ba443f3b2a"
+    },
+    "spine": {
+      "path": "artwork/spines/277.jpg",
+      "width": 132,
+      "height": 752,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "277",
+      "source_item_id": "K652130249",
+      "edition": "기본",
+      "sha256": "1c61a8d35a599acdf6144279699a6d0b93b74e134acafc6fc90dbcd08764397b"
+    }
+  },
+  "278": {
+    "front": {
+      "path": "artwork/covers/278.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "278",
+      "source_item_id": "K722130452",
+      "edition": "기본",
+      "sha256": "81875fde90919ce9879144c172851d4cdfb526932e194737d7fc99e30c99ba57"
+    },
+    "spine": {
+      "path": "artwork/spines/278.jpg",
+      "width": 36,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "278",
+      "source_item_id": "K722130452",
+      "edition": "기본",
+      "sha256": "e892ea9785d2f6e797569674384e0aa2e6d4880386064257e1e6163d922049be"
+    }
+  },
+  "279": {
+    "front": {
+      "path": "artwork/covers/279.jpg",
+      "width": 500,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "279",
+      "source_item_id": "K142131673",
+      "edition": "기본",
+      "sha256": "77f338969820af41d09867fabe3106dfbcabdef6570e58f5ec13b3cb011a4417"
+    },
+    "spine": {
+      "path": "artwork/spines/279.jpg",
+      "width": 29,
+      "height": 749,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "279",
+      "source_item_id": "K142131673",
+      "edition": "기본",
+      "sha256": "133f15b64fb00847849cb295dfb9d5c92ee433c5722906218767a3daed59b36f"
+    }
+  },
+  "280": {
+    "front": {
+      "path": "artwork/covers/280.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "280",
+      "source_item_id": "K292131182",
+      "edition": "기본",
+      "sha256": "b5d13e9aaf099a73d9132b456db684ea191c5987ae4dd0beb9a9335dd165aa21"
+    },
+    "spine": {
+      "path": "artwork/spines/280.jpg",
+      "width": 32,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "280",
+      "source_item_id": "K292131182",
+      "edition": "기본",
+      "sha256": "9c09ab1b162d5faebd8ca04442fa92de83d6406765629edf7bf12a91cd53f933"
+    }
+  },
+  "281": {
+    "front": {
+      "path": "artwork/covers/281.jpg",
+      "width": 500,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "281",
+      "source_item_id": "K182132872",
+      "edition": "기본",
+      "sha256": "b122601bc6dfc28759acd359f01ea5dd0741cdb3f2e0719e4d03d9920f27eeac"
+    },
+    "spine": {
+      "path": "artwork/spines/281.jpg",
+      "width": 92,
+      "height": 750,
+      "source": "Aladin; user-supplied archive",
+      "source_record": "281",
+      "source_item_id": "K182132872",
+      "edition": "기본",
+      "sha256": "049921c4de11ff0dc9b3e452b094374fea13f7d076b03b6ebeaf950ae24a10e1"
+    }
+  }
+}
