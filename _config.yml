@@ -1,0 +1,3 @@
+exclude:
+  - update_catalog.py
+  - artwork-catalog.json
