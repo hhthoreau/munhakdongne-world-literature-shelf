@@ -17,7 +17,7 @@ dialog{padding:0;border:1px solid #ddd4c3;border-radius:18px;background:#f9f6ed;
 
 /* Image-aware artwork, reversible local registrations and gallery view */
 .art-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;background:#f6f3ec;z-index:2;image-rendering:auto}
-.spine .art-img{background:#e8e4dc;object-fit:contain}
+.spine .art-img{background:transparent;object-fit:fill}
 .spine.has-art{border-radius:2px;box-shadow:inset 1px 0 2px #fff5,2px 0 5px #0009}
 .spine.has-art:before,.spine.has-art:after{display:none}
 .spine-status{z-index:4}
@@ -133,6 +133,10 @@ function filtered(){const q=normalize($("search").value), c=$("country").value,l
 function metrics(){let owned=0,read=0;for(const b of books){const r=getRecord(b.id);owned+=+r.owned;read+=+(r.read==="read")}for(const [id,val] of [["stat-total",books.length],["stat-owned",owned],["stat-read",read]]){const e=$(id);e.replaceChildren(document.createTextNode(val));e.append(el("i",null,"권"))}$("nav-owned").textContent=owned;$("nav-read").textContent=read;let pct=100*read/books.length;$("progress-fill").style.width=pct+"%";$("progress-text").textContent=pct.toFixed(pct%1?1:0)+"%"}
 // Pack consecutive books by their actual spine proportions, not a fixed book count.
 const SHELF_HEIGHT=210, SHELF_GAP=2, ROWS_PER_PAGE=3;
+// Known dimensions of YES24 spine images, measured from the delivered artwork.
+// Reserve the correct width before the remote image arrives to avoid pale side bars.
+const API_SPINE_WIDTHS=Object.freeze({1:36,3:43,4:34,5:23,6:17,7:17,8:18,9:24,10:40,11:21,12:50,13:40,14:32,15:29,16:16,17:33,19:27,20:22,21:16,22:24,23:30,24:42,25:27,26:32,27:17,28:19,29:17,30:22,31:32,32:23,33:31,34:28,35:19,36:41,38:17,39:20,40:21,41:26,42:17,43:38,44:30,46:19,47:17,48:33,49:21,50:17,51:28,52:34,53:20,55:18,56:29,57:22,62:25,63:31,64:33,66:21,68:19,71:23,72:51,75:38,77:41,78:18,79:44,80:39,97:27,104:18,120:56,160:15,171:33,173:17,184:45,189:38,248:31});
+const apiSpineRatios=new Map();
 let shelfRows=[], currentStart=0, currentPageMax=1, lastShelfWidth=0;
 function shelfCapacity(){
  const main=document.querySelector("main"),mc=getComputedStyle(main),lc=getComputedStyle($("shelf"));
@@ -144,8 +148,28 @@ function shelfCapacity(){
  return {width:Math.max(80,Math.floor(outer-inset)),inset};
 }
 function spineRatio(b){
- const r=localArt.get(artKey(b.id,"spine"))?.ratio, x=STATIC_ART[b.id];
- return Number.isFinite(r)&&r>0?r:x?.[2]&&x?.[3]?x[2]/x[3]:.105;
+ const r=localArt.get(artKey(b.id,"spine"))?.ratio;
+ if(Number.isFinite(r)&&r>0)return r;
+ const stored=staticImage(b.id,"spine");
+ if(stored)return stored.ratio;
+ const hinted=API_SPINE_WIDTHS[b.id];
+ return artEndpoint?(apiSpineRatios.get(b.id)||(hinted?hinted/400:.105)):.105;
+}
+// Refit the whole row if an API image has an unexpected aspect ratio.
+// Preserve the shelf width and gap rather than stretching individual books.
+function fitRowSpines(line){
+ if(!line||!line.isConnected)return;
+ const spines=Array.from(line.children).filter(book=>book.classList.contains("spine"));
+ if(!spines.length)return;
+ const ratios=spines.map(book=>spineRatio(BOOK_MAP.get(Number(book.dataset.id))));
+ const sum=ratios.reduce((a,b)=>a+b,0), gaps=SHELF_GAP*(spines.length-1);
+ const capacity=Number(line.dataset.capacity),compact=line.dataset.compact==="true";
+ const width=compact?Math.min(capacity,Math.ceil(sum*SHELF_HEIGHT+gaps)):capacity;
+ const height=(width-gaps)/sum;
+ if(!Number.isFinite(height)||height<=0)return;
+ if(compact)$("shelf").style.width=Math.ceil(width+Number(line.dataset.inset))+"px";
+ line.style.minHeight=height+"px";
+ spines.forEach((book,i)=>{book.style.setProperty("--h",height+"px");book.style.flex="0 0 "+(ratios[i]*height)+"px"});
 }
 function packShelves(items,capacity){
  if(!items.length)return [];
@@ -181,6 +205,8 @@ function makeShelf(rows,capacity){
  for(const row of rows){
   const shelf=el("div","shelf"),first=String(row.items[0].id).padStart(3,"0"),last=String(row.items[row.items.length-1].id).padStart(3,"0"),label=el("div","shelf-label",first===last?first:first+" — "+last),line=el("div","books");
   line.style.minHeight=row.height+"px";
+  line.dataset.capacity=capacity.width;line.dataset.inset=capacity.inset;
+  line.dataset.compact=String(rows.length===1&&row.width<capacity.width);
   for(let i=0;i<row.items.length;i++){
    const book=makeSpine(row.items[i]);book.style.setProperty("--h",row.height+"px");
    book.style.flex="0 0 "+(row.ratios[i]*row.height)+"px";book.style.maxWidth="none";line.append(book);
@@ -259,6 +285,11 @@ const img=el("img","art-img");img.alt="";img.dataset.src=item.url;img.dataset.so
 img.onload=()=>{if(!img.isConnected||target.querySelector(".art-img")!==img)return;const ratio=img.naturalWidth/img.naturalHeight;
 if(item.source==="api"&&((face==="spine"&&(ratio>.42||ratio<.025))||(face!=="spine"&&(ratio>.95||ratio<.35)))){img.remove();target.classList.remove("has-art");return}
 if(face==="front"&&target.closest("#book-object"))$("book-object").style.setProperty("--cover-ratio",String(ratio));
+if(face==="spine"&&item.source==="api"&&Number.isFinite(ratio)&&ratio>0){
+ apiSpineRatios.set(b.id,ratio);
+ const reserved=parseFloat(target.style.flexBasis)/parseFloat(target.style.getPropertyValue("--h"));
+ if(!Number.isFinite(reserved)||Math.abs(reserved-ratio)>.0002)fitRowSpines(target.closest(".books"));
+}
 target.classList.add("has-art");img.style.visibility="visible";if(target.closest("#book-object"))updateImageLabel();};
 img.onerror=()=>{if(target.querySelector(".art-img")!==img)return;img.remove();target.classList.remove("has-art");
  if(item.source==="static"){staticFailed.add(artKey(b.id,face));if(artEndpoint)requestArt(b).then(()=>{if(target.closest("#book-object")&&selected===b.id)applyDetailArts(b,false);else if(target.isConnected)showArt(target,b,face)})}
@@ -311,7 +342,7 @@ $("face-file").addEventListener("change",async e=>{const file=e.target.files[0],
 $("bulk-art-btn").addEventListener("click",()=>$("bulk-art-file").click());
 $("bulk-art-file").addEventListener("change",async e=>{const files=[...e.target.files];e.target.value="";let done=0,failed=0;const button=$("bulk-art-btn");button.disabled=true;for(const file of files){const match=file.name.match(/^(\d{1,3})[-_](front|spine|back)\.(jpg|jpeg|png|webp)$/i);try{if(!match)throw Error("파일명 확인");await putLocalArt(Number(match[1]),match[2].toLowerCase(),file);done++}catch{failed++}$("art-status").textContent=done+"장 등록 · "+failed+"장 실패 · "+(done+failed)+"/"+files.length}button.disabled=false;render();if(selected!==null)applyDetailArts(BOOK_MAP.get(selected))})
 function validateEndpoint(value){const u=new URL(value);if(u.protocol!=="https:"||u.username||u.password||u.search||u.hash||u.pathname!=="/")throw Error("HTTPS 백엔드 기본 주소만 입력하세요.");return u.origin}
-function setEndpoint(value){artEndpoint=value;artGeneration++;pauseUntil=0;pruneArtJobs(new Set());apiArt.clear();apiExpiry.clear();apiPending.clear();try{localStorage.setItem(ART_PREF,value)}catch{}render();if(selected!==null)applyDetailArts(BOOK_MAP.get(selected))}
+function setEndpoint(value){artEndpoint=value;artGeneration++;pauseUntil=0;pruneArtJobs(new Set());apiArt.clear();apiExpiry.clear();apiPending.clear();apiSpineRatios.clear();try{localStorage.setItem(ART_PREF,value)}catch{}render();if(selected!==null)applyDetailArts(BOOK_MAP.get(selected))}
 $("save-art-endpoint").addEventListener("click",async()=>{const status=$("api-status"),button=$("save-art-endpoint");button.disabled=true;status.textContent="연결 확인 중…";try{const address=validateEndpoint($("art-endpoint").value.trim());const res=await fetch(address+"/api/munhakdongne/health",{signal:AbortSignal.timeout(10000),credentials:"omit"});const data=await res.json();if(!res.ok||data.service!=="munhakdongne-artwork"||data.configured!==true||data.rateLimit!==true)throw Error("백엔드 설정 또는 API 키 등록을 확인하세요.");setEndpoint(address);status.textContent="연결 완료. 필요한 이미지부터 불러옵니다."}catch(err){status.textContent="연결 실패: "+err.message}finally{button.disabled=false}})
 $("clear-art-endpoint").addEventListener("click",()=>{setEndpoint("");$("art-endpoint").value="";$("api-status").textContent="자동 조회 연결을 해제했습니다."})
 
